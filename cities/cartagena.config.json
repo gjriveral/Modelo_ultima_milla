@@ -1,0 +1,62 @@
+{
+  "id": "cartagena",
+  "nombre_ciudad": "Cartagena",
+  "tipo_unidad_administrativa": "localidad",
+  "numero_unidades": 3,
+  "nota_unidades": "3 localidades actuales: Histórica y del Caribe Norte, De la Virgen y Turística, Industrial y de la Bahía. Hay un estudio para ampliar a 5, sin aprobación del Concejo. El 5 no se usa como cifra vigente.",
+  "estado_transicion": {
+    "activo": true,
+    "descripcion": "Estudio de ampliar de 3 a 5 localidades, sin aprobación del Concejo. Hasta esa aprobación el protocolo solo puede usar las 3 localidades actuales, cuando la ciudad entregue su GeoJSON."
+  },
+  "estado_perfil": "plantilla sin datos",
+  "fuentes": {
+    "tiempo_viaje_o_velocidad": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Serie por corredor: identificador, nombre, inicio, fin, longitud y tiempo de viaje o velocidad, con marca de tiempo.",
+      "frecuencia_sugerida": "mensual",
+      "fuente_en_su_ciudad": ""
+    },
+    "geometria_vial_oficial": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Segmentos de la red vial oficial con nombre de vía y sistema de coordenadas declarado.",
+      "frecuencia_sugerida": "cuando la red vial oficial se actualice",
+      "fuente_en_su_ciudad": ""
+    },
+    "aforo_vehicular": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Aforo por punto o por corredor, con fecha y composición vehicular si existe.",
+      "frecuencia_sugerida": "mensual",
+      "fuente_en_su_ciudad": ""
+    },
+    "siniestralidad_vial": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Siniestros con unidad administrativa, fecha, heridos y muertos.",
+      "frecuencia_sugerida": "según el corte histórico que publique la ciudad",
+      "fuente_en_su_ciudad": ""
+    },
+    "limites_administrativos": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "GeoJSON de las 3 localidades vigentes, con código y nombre. No se anticipa una capa de 5.",
+      "frecuencia_sugerida": "cuando cambie la división administrativa",
+      "fuente_en_su_ciudad": ""
+    },
+    "vulnerabilidad_socioeconomica": {
+      "requerida": false,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Indicador de vulnerabilidad ya agregado a la localidad. Si no existe, el protocolo espacial se corre igual.",
+      "frecuencia_sugerida": "anual, solo si la ciudad ya publica el indicador",
+      "fuente_en_su_ciudad": ""
+    }
+  }
+}

@@ -1,0 +1,19 @@
+﻿corredor_manual,corredor_canonico,comuna_manual,comuna_codigo_manual,comuna_dominante_pesos,comuna_codigo_dominante,length_share_dominante,coincide,nota
+Calle 46 - Bombona,Calle 46 - Bombona,La Candelaria,10,,,,0,sin_peso_geometria
+Calle 48 - Pichincha,Calle 48 - Pichincha,La Candelaria,10,La Candelaria,10,0.6081997431971239,1,
+Calle 52 Av La Playa Calzada norte,Calle 52 Av La Playa,La Candelaria,10,,,,0,sin_peso_geometria
+Calle 52 Av La Playa Calzada sur,Calle 52 Av La Playa,La Candelaria,10,,,,0,sin_peso_geometria
+Calle 53 Avenida de Greiff,Calle 53 Avenida de Greiff,La Candelaria,10,,,,0,sin_peso_geometria
+Calle 54,Calle 54,La Candelaria,10,Laureles Estadio,11,0.16888569465898473,0,
+Carrera 43 - Girardot,Carrera 43 - Girardot,La Candelaria,10,La Candelaria,10,0.9017566142246081,1,
+Carrera 45 - El Palo,Carrera 45 - El Palo,La Candelaria,10,La Candelaria,10,0.8892705700582946,1,
+Carrera 47 - Sucre,Carrera 47 - Sucre,La Candelaria,10,La Candelaria,10,1.0,1,
+Carrera 50 - Palace,Carrera 50 - Palace,La Candelaria,10,La Candelaria,10,0.8436204056474249,1,
+Carrera 51 - Bolivar,Carrera 51 - Bolivar,La Candelaria,10,La Candelaria,10,0.8233544806386572,1,
+Carrera 53 - Cundinamarca,Carrera 53 - Cundinamarca,La Candelaria,10,La Candelaria,10,0.5256397127551397,1,
+Carrera 54 - Cucuta,Carrera 54 - Cucuta,La Candelaria,10,La Candelaria,10,1.0,1,
+Girardot,Girardot,La Candelaria,10,La Candelaria,10,1.0,1,
+Avenida Oriental,Avenida Oriental,La Candelaria,10,La Candelaria,10,0.9158299577662778,1,
+Avenida Guayabal,Avenida Guayabal,Guayabal,15,Guayabal,15,0.9773656416132444,1,
+Avenida El Poblado,Avenida El Poblado,El Poblado,14,El Poblado,14,0.6658640625997455,1,
+Autopista Sur,Autopista Sur,Guayabal,15,,,,0,sin_peso_geometria

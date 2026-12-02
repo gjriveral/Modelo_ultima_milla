@@ -1,0 +1,62 @@
+{
+  "id": "bucaramanga",
+  "nombre_ciudad": "Bucaramanga",
+  "tipo_unidad_administrativa": "comuna",
+  "numero_unidades": 17,
+  "nota_unidades": "17 comunas urbanas. También hay corregimientos rurales; su conteo no está en este perfil y lo completa el equipo municipal. No se inventa esa cifra.",
+  "estado_transicion": {
+    "activo": false,
+    "descripcion": null
+  },
+  "estado_perfil": "plantilla sin datos",
+  "fuentes": {
+    "tiempo_viaje_o_velocidad": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Serie por corredor: identificador, nombre, inicio, fin, longitud y tiempo de viaje o velocidad, con marca de tiempo.",
+      "frecuencia_sugerida": "mensual",
+      "fuente_en_su_ciudad": ""
+    },
+    "geometria_vial_oficial": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Segmentos de la red vial oficial con nombre de vía y sistema de coordenadas declarado.",
+      "frecuencia_sugerida": "cuando la red vial oficial se actualice",
+      "fuente_en_su_ciudad": ""
+    },
+    "aforo_vehicular": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Aforo por punto o por corredor, con fecha y composición vehicular si existe.",
+      "frecuencia_sugerida": "mensual",
+      "fuente_en_su_ciudad": ""
+    },
+    "siniestralidad_vial": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Siniestros con unidad administrativa, fecha, heridos y muertos.",
+      "frecuencia_sugerida": "según el corte histórico que publique la ciudad",
+      "fuente_en_su_ciudad": ""
+    },
+    "limites_administrativos": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "GeoJSON con un polígono por comuna urbana y, si la ciudad los incluye, por corregimiento. El archivo debe decir cuál es cuál.",
+      "frecuencia_sugerida": "cuando cambie la división administrativa",
+      "fuente_en_su_ciudad": ""
+    },
+    "vulnerabilidad_socioeconomica": {
+      "requerida": false,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Indicador de vulnerabilidad ya agregado a la comuna. Si no existe, el protocolo espacial se corre igual.",
+      "frecuencia_sugerida": "anual, solo si la ciudad ya publica el indicador",
+      "fuente_en_su_ciudad": ""
+    }
+  }
+}

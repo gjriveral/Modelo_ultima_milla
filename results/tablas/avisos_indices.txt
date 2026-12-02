@@ -1,0 +1,3 @@
+idx_riesgo_clima del export es constante (0.5). No se trata como medición y no entra al panel.
+idx_riesgo_clima recalculado unido en 45 filas comuna-año. El resto queda NaN.
+Sin índices de tesis para los años 2025. El export cubre 2022-2024. Esas filas quedan NaN; no se rellenan.

@@ -1,0 +1,22 @@
+{
+  "xgboost": {
+    "max_depth": 2,
+    "min_child_weight": 5,
+    "min_child_samples": 5,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "learning_rate": 0.01,
+    "n_estimators": 500,
+    "r2_seleccion": -0.30985989050283463
+  },
+  "lightgbm": {
+    "max_depth": 3,
+    "min_child_weight": 20,
+    "min_child_samples": 20,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.1,
+    "learning_rate": 0.1,
+    "n_estimators": 500,
+    "r2_seleccion": -0.2859840616914499
+  }
+}

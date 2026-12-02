@@ -1,0 +1,3 @@
+﻿archivo,variable,I,p_sim,EI,z_sim,n_valid,n_sin_dato,n_islas,motivo,queen_n,queen_aristas,filas_panel,n_unidades,lisa_alpha,mapa_dpi
+comuna_mes_integrado.parquet,indice_congestion_p85,-0.0736017152216929,0.442,-0.07692307692307693,0.04741684592676886,14,7,0,ok,21,59,3278,21,0.05,300
+comuna_mes_integrado.parquet,tasa_siniestralidad,0.1818505132247779,0.052,-0.06666666666666667,1.786237883168366,16,5,0,ok,21,59,3278,21,0.05,300

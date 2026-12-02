@@ -1,0 +1,4 @@
+﻿archivo,hoja,schema,filas_leidas,filas_validas,filas_descartadas,motivo,n
+Aforo_lpr_medellin.xlsx,Aforo_mensual_ciudad,aforo_mensual_ciudad,16772,16772,0,marcado_dias_validos_lt_20,2703
+Aforo_lpr_medellin.xlsx,Aforo_mensual_ciudad,aforo_mensual_ciudad,16772,16772,0,marcado_location_invalida,1113
+_TOTAL,,,16772,16772,0,todas,3816

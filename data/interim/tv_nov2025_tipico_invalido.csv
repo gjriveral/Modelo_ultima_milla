@@ -1,0 +1,55 @@
+﻿corredor,sentido,anio,mes,tv_tipico_mediana,n,tv_tipico_ref,n_meses_ref,umbral,invalido
+Avenida Regional,SN,2025,11,2.0,475,406.0,27,81.2,True
+Carrera 64C,NS,2025,11,5.0,475,403.0,27,80.60000000000001,True
+Autopista Sur,NS,2025,11,4.0,475,533.0,27,106.60000000000001,True
+Avenida 80,SN,2025,11,9.0,475,776.0,27,155.20000000000002,True
+Avenida 80,NS,2025,11,7.0,475,788.0,27,157.60000000000002,True
+Carrera 64C,SN,2025,11,6.0,475,428.0,27,85.60000000000001,True
+Avenida El Poblado,SN,2025,11,14.0,475,611.0,27,122.2,True
+Avenida Las Palmas,NS,2025,11,11.0,475,568.0,27,113.60000000000001,True
+Avenida Las Palmas,SN,2025,11,12.0,475,511.0,27,102.2,True
+Avenida El Poblado,NS,2025,11,13.0,475,621.0,27,124.2,True
+Avenida Guayabal,NS,2025,11,15.0,475,480.0,27,96.0,True
+Calle 30,WE,2025,11,19.0,475,478.0,27,95.60000000000001,True
+Avenida Guayabal,SN,2025,11,16.0,475,493.0,27,98.60000000000001,True
+Avenida 33,EW,2025,11,17.0,475,379.0,27,75.8,True
+Avenida 33,WE,2025,11,18.0,475,366.0,27,73.2,True
+Calle 30,EW,2025,11,20.0,475,477.0,27,95.4,True
+Avenida Ferrocarril,SN,2025,11,24.0,475,370.0,27,74.0,True
+Avenida San Juan,WE,2025,11,21.0,475,468.0,27,93.60000000000001,True
+Avenida San Juan,EW,2025,11,22.0,475,425.0,27,85.0,True
+Avenida Ferrocarril,NS,2025,11,23.0,475,383.0,27,76.60000000000001,True
+Avenida Oriental,SN,2025,11,25.0,475,396.0,27,79.2,True
+Avenida Las Vegas,SN,2025,11,78.5,950,208.5,27,41.7,False
+Avenida Oriental,NS,2025,11,26.0,475,373.0,27,74.60000000000001,True
+Avenida Colombia,WE,2025,11,31.0,475,402.5,26,80.5,True
+Avenida Colombia,EW,2025,11,32.0,475,387.0,26,77.4,True
+Avenida Las Vegas,NS,2025,11,77.0,950,199.0,27,39.800000000000004,False
+Avenida Nutibara,SN,2025,11,50.0,475,251.0,27,50.2,True
+Avenida Nutibara,NS,2025,11,51.0,475,244.0,27,48.800000000000004,False
+Carrera 65,SN,2025,11,52.0,475,342.0,27,68.4,True
+Carrera 45 - El Palo,SN,2025,11,122.0,475,400.0,27,80.0,False
+Girardot,NS,2025,11,115.0,475,112.0,27,22.400000000000002,False
+Carrera 50 - Palace,SN,2025,11,127.0,475,255.0,27,51.0,False
+Carrera 43 - Girardot,NS,2025,11,123.0,475,349.0,27,69.8,False
+Calle 44 - San Juan Calzada Sur,WE,2025,11,124.0,475,140.0,27,28.0,False
+Calle 44 - San Juan Calzada Norte,EW,2025,11,125.0,475,128.0,27,25.6,False
+Carrera 51 - Bolivar,NS,2025,11,126.0,475,143.0,27,28.6,False
+Carrera 53 - Cundinamarca,SN,2025,11,128.0,475,125.0,27,25.0,False
+Calle 46 - Bombona,WE,2025,11,133.0,475,443.0,27,88.60000000000001,False
+Carrera 54 - Cucuta,NS,2025,11,129.0,475,284.0,27,56.800000000000004,False
+Carrera 47 - Sucre,NS,2025,11,130.0,475,302.0,27,60.400000000000006,False
+Calle 48 - Pichincha,EW,2025,11,131.5,950,165.5,27,33.1,False
+Calle 54,EW,2025,11,134.0,475,278.0,27,55.6,False
+Calle 58 Av Oriental Calzada norte,EW,2025,11,139.0,475,121.0,27,24.200000000000003,False
+Avenida Ferrocarril Calzada este,SN,2025,11,135.0,475,152.0,27,30.400000000000002,False
+Avenida Ferrocarril Calzada oeste,NS,2025,11,136.0,475,168.0,27,33.6,False
+Av Oriental Calzada este,SN,2025,11,137.0,475,336.0,27,67.2,False
+Av Oriental Calzada oeste,NS,2025,11,138.0,475,362.0,27,72.4,False
+Calle 52 Av La Playa Calzada norte,EW,2025,11,141.0,475,298.0,27,59.6,False
+Calle 58 Av Oriental Calzada sur,WE,2025,11,140.0,475,127.0,27,25.400000000000002,False
+Calle 53 Avenida de Greiff,EW,2025,11,144.0,475,179.0,27,35.800000000000004,False
+Calle 52 Av La Playa Calzada sur,WE,2025,11,142.0,475,105.0,27,21.0,False
+Av Primero de Mayo,EW,2025,11,143.0,475,71.0,27,14.200000000000001,False
+Avenida Regional Paralela,NS,2025,11,146.0,475,471.0,27,94.2,False
+Avenida Regional Paralela,SN,2025,11,147.0,475,562.0,27,112.4,False

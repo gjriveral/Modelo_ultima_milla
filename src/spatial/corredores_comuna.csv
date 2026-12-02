@@ -1,0 +1,73 @@
+corredor,comuna,comuna_codigo,confianza,incluir,notas
+Calle 46 - Bombona,La Candelaria,10,alta,1,Centro
+Calle 48 - Pichincha,La Candelaria,10,alta,1,Centro
+Calle 52 Av La Playa Calzada norte,La Candelaria,10,alta,1,Centro
+Calle 52 Av La Playa Calzada sur,La Candelaria,10,alta,1,Centro
+Calle 53 Avenida de Greiff,La Candelaria,10,alta,1,Centro
+Calle 54,La Candelaria,10,alta,1,Centro
+Carrera 43 - Girardot,La Candelaria,10,alta,1,Centro; revisar si unificar con Girardot
+Carrera 45 - El Palo,La Candelaria,10,alta,1,Centro
+Carrera 47 - Sucre,La Candelaria,10,alta,1,Centro
+Carrera 50 - Palace,La Candelaria,10,alta,1,Centro
+Carrera 51 - Bolivar,La Candelaria,10,alta,1,Centro
+Carrera 53 - Cundinamarca,La Candelaria,10,alta,1,Centro
+Carrera 54 - Cucuta,La Candelaria,10,alta,1,Centro
+Girardot,La Candelaria,10,alta,1,Posible duplicado de Carrera 43 - Girardot
+Avenida Oriental,La Candelaria,10,alta,1,Tramo centro
+Avenida Guayabal,Guayabal,15,alta,1,
+Avenida El Poblado,El Poblado,14,alta,1,
+Autopista Sur,Guayabal,15,alta,1,Continua hacia Itagui (fuera de Medellin)
+Av Oriental Calzada este,La Candelaria,10,revisar,0,Puede tocar Buenos Aires (9)
+Av Oriental Calzada oeste,La Candelaria,10,revisar,0,Puede tocar Buenos Aires (9)
+Av Oriental Calzada este,Buenos Aires,9,revisar,0,
+Av Oriental Calzada oeste,Buenos Aires,9,revisar,0,
+Calle 58 Av Oriental Calzada norte,La Candelaria,10,revisar,0,Limite 10/9
+Calle 58 Av Oriental Calzada sur,La Candelaria,10,revisar,0,Limite 10/9
+Calle 58 Av Oriental Calzada norte,Buenos Aires,9,revisar,0,
+Calle 58 Av Oriental Calzada sur,Buenos Aires,9,revisar,0,
+Avenida Colombia,Laureles Estadio,11,revisar,0,Cruza 11 y 10
+Avenida Colombia,La Candelaria,10,revisar,0,
+Avenida San Juan,La Candelaria,10,revisar,0,Eje oriente-occidente 10-16-12
+Avenida San Juan,Belen,16,revisar,0,
+Avenida San Juan,La America,12,revisar,0,
+Calle 44 - San Juan Calzada Norte,La Candelaria,10,revisar,0,Mismo eje San Juan
+Calle 44 - San Juan Calzada Sur,La Candelaria,10,revisar,0,
+Calle 44 - San Juan Calzada Norte,Belen,16,revisar,0,
+Calle 44 - San Juan Calzada Sur,Belen,16,revisar,0,
+Avenida 33,Laureles Estadio,11,revisar,0,Conecta 11-12-13
+Avenida 33,La America,12,revisar,0,
+Avenida 33,San Javier,13,revisar,0,
+Avenida 80,Robledo,7,revisar,0,Corredor largo N-S
+Avenida 80,Laureles Estadio,11,revisar,0,
+Avenida 80,La America,12,revisar,0,
+Avenida 80,Belen,16,revisar,0,
+Avenida Regional,Castilla,5,revisar,0,Paralela al rio; cruza varias
+Avenida Regional,Aranjuez,4,revisar,0,
+Avenida Regional,La Candelaria,10,revisar,0,
+Avenida Regional,Guayabal,15,revisar,0,
+Avenida Regional Paralela,Castilla,5,revisar,0,
+Avenida Regional Paralela,Aranjuez,4,revisar,0,
+Avenida Regional Paralela,La Candelaria,10,revisar,0,
+Avenida Regional Paralela,Guayabal,15,revisar,0,
+Avenida Ferrocarril,Castilla,5,revisar,0,Eje metro N-S
+Avenida Ferrocarril,La Candelaria,10,revisar,0,
+Avenida Ferrocarril,Guayabal,15,revisar,0,
+Avenida Ferrocarril Calzada este,Castilla,5,revisar,0,
+Avenida Ferrocarril Calzada este,La Candelaria,10,revisar,0,
+Avenida Ferrocarril Calzada este,Guayabal,15,revisar,0,
+Avenida Ferrocarril Calzada oeste,Castilla,5,revisar,0,
+Avenida Ferrocarril Calzada oeste,La Candelaria,10,revisar,0,
+Avenida Ferrocarril Calzada oeste,Guayabal,15,revisar,0,
+Avenida Las Palmas,El Poblado,14,revisar,0,Sube a Santa Elena
+Avenida Las Palmas,Santa Elena,90,revisar,0,
+Avenida Las Vegas,El Poblado,14,revisar,0,Limite con Envigado (fuera de Medellin)
+Avenida Nutibara,Belen,16,revisar,0,Puede tocar La America
+Avenida Nutibara,La America,12,revisar,0,
+Calle 30,Guayabal,15,revisar,0,Puede tocar Belen
+Calle 30,Belen,16,revisar,0,
+Av Primero de Mayo,Guayabal,15,revisar,0,Puede tocar Belen
+Av Primero de Mayo,Belen,16,revisar,0,
+Carrera 64C,Castilla,5,revisar,0,Puede entrar a Robledo
+Carrera 64C,Robledo,7,revisar,0,
+Carrera 65,Castilla,5,revisar,0,Puede entrar a Robledo
+Carrera 65,Robledo,7,revisar,0,

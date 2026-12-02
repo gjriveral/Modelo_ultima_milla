@@ -1,0 +1,7 @@
+variable,abs_mean
+mes,0.082328
+tasa_muertos,0.055639
+precip_mm_acum,0.053763
+tasa_siniestros,0.026306
+autos_suma,0.021450
+lag_espacial_y,0.015692

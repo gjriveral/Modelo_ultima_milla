@@ -1,0 +1,62 @@
+{
+  "id": "medellin",
+  "nombre_ciudad": "Medellín",
+  "tipo_unidad_administrativa": "comuna",
+  "numero_unidades": 21,
+  "nota_unidades": "16 comunas urbanas y 5 corregimientos (códigos 50, 60, 70, 80 y 90). El protocolo usa esas 21 unidades del límite administrativo.",
+  "estado_transicion": {
+    "activo": false,
+    "descripcion": null
+  },
+  "estado_perfil": "configurado con datos reales",
+  "fuentes": {
+    "tiempo_viaje_o_velocidad": {
+      "requerida": true,
+      "disponible": true,
+      "ruta": "Datos/anexoTDV-download-20260908T024201Z-1-001 (1)",
+      "esquema_esperado": "Un libro por mes. Columnas de trabajo: ID Corredor, Corredor, Inicio, Fin, longitud km, tiempo de viaje y TV típico cuando el esquema lo trae.",
+      "frecuencia_sugerida": "mensual",
+      "fuente_en_su_ciudad": "Anexo TDV ya usado por src/etl/tiempos_viaje.py"
+    },
+    "geometria_vial_oficial": {
+      "requerida": true,
+      "disponible": true,
+      "ruta": "https://www.medellin.gov.co/servidormapas/rest/services/transporte/VA_SIGMOV_Segmentovial/MapServer/1",
+      "esquema_esperado": "Segmentos viales oficiales con nombre de vía, en el CRS nativo de la capa (en Medellín, EPSG:9377). El protocolo no sustituye esta capa por un trazado dibujado a mano.",
+      "frecuencia_sugerida": "cuando la red vial oficial se actualice",
+      "fuente_en_su_ciudad": "Geomedellín, capa Segmento vial – flujo (VA_SIGMOV_Segmentovial/1)"
+    },
+    "aforo_vehicular": {
+      "requerida": true,
+      "disponible": true,
+      "ruta": "Datos/Aforo_lpr_medellin.xlsx",
+      "esquema_esperado": "Aforo mensual por punto, con localización y composición vehicular.",
+      "frecuencia_sugerida": "mensual",
+      "fuente_en_su_ciudad": "Aforo LPR, hoja Aforo_mensual_ciudad, leído por src/etl/aforo.py"
+    },
+    "siniestralidad_vial": {
+      "requerida": true,
+      "disponible": true,
+      "ruta": "Datos/datos anonimizados siniestralidad 2014-2025 (1).xlsx",
+      "esquema_esperado": "Siniestros con unidad administrativa, fecha, heridos y muertos. La unidad llega como nombre y se normaliza al código del perfil.",
+      "frecuencia_sugerida": "según el corte histórico que publique la ciudad",
+      "fuente_en_su_ciudad": "Archivo anonimizado 2014-2025 leído por src/etl/siniestralidad.py"
+    },
+    "limites_administrativos": {
+      "requerida": true,
+      "disponible": true,
+      "ruta": "Datos/comunas_medellin.geojson",
+      "esquema_esperado": "Un polígono por unidad, con código y nombre. Copia de trabajo en el repositorio: data/external/comunas_medellin.geojson.",
+      "frecuencia_sugerida": "cuando cambie la división administrativa",
+      "fuente_en_su_ciudad": "Límite administrativo de Medellín (GeoJSON de comunas y corregimientos)"
+    },
+    "vulnerabilidad_socioeconomica": {
+      "requerida": false,
+      "disponible": true,
+      "ruta": "Tesis/indices_comunas.csv",
+      "esquema_esperado": "Índice ya agregado a la unidad administrativa, por año. No es un insumo del protocolo espacial.",
+      "frecuencia_sugerida": "anual, si la ciudad actualiza la encuesta o el índice",
+      "fuente_en_su_ciudad": "IVC de la tesis, construido con la Encuesta de Calidad de Vida de Medellín y el IPM, a nivel de comuna"
+    }
+  }
+}

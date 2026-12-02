@@ -1,0 +1,10 @@
+﻿archivo,hoja,schema,filas_leidas,filas_validas,filas_descartadas,motivo,n
+comuna_mes_integrado.parquet,comuna_mes,dataset_modelo,3278,137,0,filas_con_lag_espacial_t_menos_1,389
+comuna_mes_integrado.parquet,comuna_mes,dataset_modelo,3278,137,0,filas_con_target,137
+comuna_mes_integrado.parquet,comuna_mes,dataset_modelo,3278,137,0,filas_idx_habitat_no_nulo,0
+comuna_mes_integrado.parquet,comuna_mes,dataset_modelo,3278,137,0,filas_panel,3278
+comuna_mes_integrado.parquet,comuna_mes,dataset_modelo,3278,137,0,indices_tesis_presentes,0
+comuna_mes_integrado.parquet,comuna_mes,dataset_modelo,3278,137,0,lag_espacial_usa_t_menos_1,1
+comuna_mes_integrado.parquet,comuna_mes,dataset_modelo,3278,137,0,target_sin_siniestralidad,1
+comuna_mes_integrado.parquet,comuna_mes,dataset_modelo,3278,137,0,variables_diccionario,28
+_TOTAL,,,3278,137,0,todas,3834

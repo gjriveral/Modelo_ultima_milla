@@ -1,0 +1,62 @@
+{
+  "id": "cali",
+  "nombre_ciudad": "Cali",
+  "tipo_unidad_administrativa": "mixto",
+  "numero_unidades": null,
+  "nota_unidades": "Actualmente: 22 comunas urbanas y 15 corregimientos rurales. En transición: el Distrito Especial de Cali está reorganizando esa división en 7 u 8 localidades. Este perfil no elige uno de los dos estados.",
+  "estado_transicion": {
+    "activo": true,
+    "descripcion": "Actualmente comunas y corregimientos; en transición hacia localidades (7 u 8). El perfil conserva los dos estados hasta que la ciudad declare cuál capa de límites usa el protocolo."
+  },
+  "estado_perfil": "plantilla sin datos",
+  "fuentes": {
+    "tiempo_viaje_o_velocidad": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Serie por corredor: identificador, nombre, inicio, fin, longitud y tiempo de viaje o velocidad, con marca de tiempo.",
+      "frecuencia_sugerida": "mensual",
+      "fuente_en_su_ciudad": ""
+    },
+    "geometria_vial_oficial": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Segmentos de la red vial oficial con nombre de vía y sistema de coordenadas declarado.",
+      "frecuencia_sugerida": "cuando la red vial oficial se actualice",
+      "fuente_en_su_ciudad": ""
+    },
+    "aforo_vehicular": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Aforo por punto o por corredor, con fecha y composición vehicular si existe.",
+      "frecuencia_sugerida": "mensual",
+      "fuente_en_su_ciudad": ""
+    },
+    "siniestralidad_vial": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Siniestros con unidad administrativa, fecha, heridos y muertos.",
+      "frecuencia_sugerida": "según el corte histórico que publique la ciudad",
+      "fuente_en_su_ciudad": ""
+    },
+    "limites_administrativos": {
+      "requerida": true,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "GeoJSON de la capa que la ciudad declare vigente. Mientras dure la transición, no se mezclan comunas y localidades en un solo archivo sin decir cuál es cuál.",
+      "frecuencia_sugerida": "cuando cambie la división administrativa",
+      "fuente_en_su_ciudad": ""
+    },
+    "vulnerabilidad_socioeconomica": {
+      "requerida": false,
+      "disponible": false,
+      "ruta": null,
+      "esquema_esperado": "Indicador de vulnerabilidad ya agregado a la unidad que la ciudad declare. Si no existe, el protocolo espacial se corre igual.",
+      "frecuencia_sugerida": "anual, solo si la ciudad ya publica el indicador",
+      "fuente_en_su_ciudad": ""
+    }
+  }
+}

@@ -1,0 +1,54 @@
+﻿archivo,hoja,schema,filas_leidas,filas_validas,filas_descartadas,motivo,n
+SIMM_PM_2.3.1_GRAL_INF05_Tiempos de viaje Entrega 01_10022023.xlsx,Hoja1,tdv_sin_tipico,30715,0,30715,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF05_Tiempos de viaje Entrega 01_10022023.xlsx,Hoja1,tdv_sin_tipico,30715,0,30715,tv_tipico_ausente,28716
+SIMM_PM_2.3.1_GRAL_INF08_Tiempos de viaje Entrega 02_01032023.xlsx,Hoja1,tdv_sin_tipico,27821,0,27821,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF08_Tiempos de viaje Entrega 02_01032023.xlsx,Hoja1,tdv_sin_tipico,27821,0,27821,tv_tipico_ausente,25822
+SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 03_11042023.xlsx,Hoja1,tdv_sin_tipico,30722,0,30722,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 03_11042023.xlsx,Hoja1,tdv_sin_tipico,30722,0,30722,tv_tipico_ausente,28723
+SIMM_PM_2.3.1_GRAL_INF13_Tiempos de viaje Entrega 04_02052023.xlsx,Hoja1,tdv_sin_tipico,27930,0,27930,tv_tipico_ausente,27930
+SIMM_PM_2.3.1_GRAL_INF14_Tiempos de viaje Entrega 05_01062023.xlsx,Hoja1,tdv_sin_tipico,7186,0,7186,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF14_Tiempos de viaje Entrega 05_01062023.xlsx,Hoja1,tdv_sin_tipico,7186,0,7186,tv_tipico_ausente,5187
+SIMM_PM_2.3.1_GRAL_INF16_Tiempos de viaje Entrega 06_04072023.xlsx,Hoja1,tdv_sin_tipico,27930,0,27930,fila_vacia,1083
+SIMM_PM_2.3.1_GRAL_INF16_Tiempos de viaje Entrega 06_04072023.xlsx,Hoja1,tdv_sin_tipico,27930,0,27930,tv_tipico_ausente,26847
+SIMM_PM_2.3.1_GRAL_INF19_Tiempos de viaje Entrega 07_03082023.xlsx,Hoja1,tdv_sin_tipico,28386,0,28386,tv_tipico_ausente,28386
+SIMM_PM_2.3.1_GRAL_INF24_Tiempos de viaje Entrega 08_11092023.xlsx,Hoja1,tdv_columnas_reordenadas,28785,28785,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF26_Tiempos de viaje Entrega 09_02102023.xlsx,Hoja1,tdv_columnas_reordenadas,29353,27354,1999,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF32_Tiempos de viaje Entrega 10_02112023.xlsx,Hoja1,tdv_sin_tipico,28386,0,28386,fila_vacia,381
+SIMM_PM_2.3.1_GRAL_INF32_Tiempos de viaje Entrega 10_02112023.xlsx,Hoja1,tdv_sin_tipico,28386,0,28386,tv_tipico_ausente,28005
+SIMM_PM_2.3.1_GRAL_INF33_Tiempos de viaje Entrega 11_07122023.xlsx,Noviembre 2023,tdv_con_tipico,26572,26572,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF34_Tiempos de viaje Entrega 12_05012024.xlsx,Diciembre 2023,tdv_con_tipico,27553,27553,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF35_Tiempos de viaje Entrega 01_07022024.xlsx,Enero 2024,tdv_con_tipico,27786,27786,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF36_Tiempos de viaje Entrega 02_01032024.xlsx,Febrero 2024,tdv_con_tipico,27786,26229,1557,fila_vacia,1557
+SIMM_PM_2.3.1_GRAL_INF37_Tiempos de viaje Entrega 03_08042024.xlsx,Marzo 2024,tdv_con_tipico,28176,28176,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF40_Tiempos de viaje Entrega 04_06052024.xlsx,Abril 2024,tdv_con_tipico,28176,27140,1036,fila_vacia,1036
+SIMM_PM_2.3.1_GRAL_INF41_Tiempos de viaje Entrega 05_04062024.xlsx,Mayo 2024,tdv_con_tipico,28066,28066,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF44_Tiempos de viaje Entrega 06_08072024.xlsx,Junio 2024,tdv_con_tipico,27191,27191,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF47_Tiempos de viaje Entrega 07_01082024.xlsx,Julio 2024,tdv_con_tipico,28177,28177,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF48_Tiempos de viaje Entrega 08_09092024.xlsx,Agosto 2024,tdv_con_tipico,28143,28143,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF50_Tiempos de viaje Entrega 09_04102024.xlsx,Septiembre 2024,tdv_con_tipico,24883,22884,1999,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF54_Tiempos de viaje Entrega 10_08112024.xlsx,Octubre 2024,tdv_con_tipico,26005,24006,1999,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF56_Tiempos de viaje Entrega 11_03122024.xlsx,Noviembre 2024,tdv_con_tipico,28143,27360,783,fila_vacia,783
+SIMM_PM_2.3.1_GRAL_INF57_Tiempos de viaje Entrega 12_09012025.xlsx,Diciembre 2024,tdv_con_tipico,28143,28101,42,fila_vacia,42
+SIMM_PM_2.3.1_GRAL_INF01_Tiempos de viaje Entrega 04_09052025.xlsx,Abril 2025,tdv_con_tipico,24571,22572,1999,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF01_Tiempos de viaje Entrega 04_09052025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF02_Tiempos de viaje Entrega 05_03062025.xlsx,Mayo 2025,tdv_con_tipico,26396,24397,1999,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF02_Tiempos de viaje Entrega 05_03062025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF03_Tiempos de viaje Entrega 06_07072025.xlsx,Junio 2025,tdv_con_tipico,24633,24633,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF03_Tiempos de viaje Entrega 06_07072025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF05_Tiempos de viaje Entrega 07_05082025.xlsx,Julio 2025,tdv_con_tipico,25736,25736,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF05_Tiempos de viaje Entrega 07_05082025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF06_Tiempos de viaje Entrega 08_05092025.xlsx,Agosto 2025,tdv_con_tipico,21807,19808,1999,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF06_Tiempos de viaje Entrega 08_05092025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF08_Tiempos de viaje Entrega 09_07102025.xlsx,Septiembre 2025,tdv_con_tipico,17727,17727,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF08_Tiempos de viaje Entrega 09_07102025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,tdv_con_tipico,27940,27940,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF11_Tiempos de viaje Entrega 11_01122025.xlsx,Noviembre 2025,tdv_con_tipico,27075,27075,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF11_Tiempos de viaje Entrega 11_01122025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF12_Tiempos de viaje Entrega 12_08012026_V2.xlsx,Diciembre 2025,tdv_con_tipico,28215,28215,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF12_Tiempos de viaje Entrega 12_08012026_V2.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+SIMM_PM_2.3.1_GRAL_INF58_Tiempos de viaje Entrega 01_04022025.xlsx,Enero 2025,tdv_con_tipico,27884,27884,0,sin_descartes,0
+SIMM_PM_2.3.1_GRAL_INF59_Tiempos de viaje Entrega 02_03032025.xlsx,Febrero 2025,tdv_con_tipico,26364,24365,1999,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF60_Tiempos de viaje Entrega 03_03042025.xlsx,Marzo 2025,tdv_con_tipico,28390,26391,1999,fila_vacia,1999
+SIMM_PM_2.3.1_GRAL_INF60_Tiempos de viaje Entrega 03_03042025.xlsx,Hoja1,hoja_no_tdv,0,0,0,hoja_no_tdv,1
+_TOTAL,,,958752,730266,228486,todas,228496

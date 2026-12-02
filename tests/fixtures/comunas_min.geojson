@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"codigo": "10", "nombre": "La Candelaria"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-75.58, 6.24], [-75.56, 6.24], [-75.56, 6.26], [-75.58, 6.26], [-75.58, 6.24]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"codigo": "14", "nombre": "El Poblado"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-75.58, 6.20], [-75.56, 6.20], [-75.56, 6.22], [-75.58, 6.22], [-75.58, 6.20]]]
+      }
+    }
+  ]
+}

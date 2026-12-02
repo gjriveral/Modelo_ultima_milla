@@ -1,0 +1,29 @@
+﻿variable,rol,formula,fuente,unidad,rezago,nota
+comuna,id,nombre canonico de la unidad (COMUNAS),panel,texto,ninguno,clave territorial
+comuna_codigo,id,"codigo oficial Medellin (1-16, 50/60/70/80/90)",panel,entero,ninguno,clave territorial
+comuna_tipo,id,comuna | corregimiento,panel,texto,ninguno,
+anio,id,anio calendario de la fila,panel,anio,ninguno,
+mes,predictor,"mes calendario en {1,...,12}",panel,mes,ninguno,estacionalidad (nivel)
+y_p85_congestion,target,"y_{i,t} = sum_{c in C_{i,t}} w_{c,i} * Q_{0.85}(TV_{c,s,t} / TV_tipico_{c,s,t}) / sum_{c in C_{i,t}} w_{c,i}; w_{c,i} = length_share del eje fisico c en la comuna i (corredores_comuna_pesos.csv). C_{i,t} = ejes con peso en i y p85 observado en t (sin dato ese mes: se excluye; no se reescalan los demas pesos salvo dividir por la suma de los presentes). Equivalente a indice_congestion_p85_media del panel. NO entra n_siniestros, n_heridos ni n_muertos.",tiempos_viaje + corredores_comuna_pesos,adimensional (TV/TV tipico),ninguno,nivel de servicio de movilidad; solo filas con TV
+tpd_suma,predictor,"sum_k TPD_{k,i,t}  (k = puntos LPR con location_valida en i)",aforo,vehiculos-dia,ninguno,contemporanea; no se deriva del target
+autos_suma,predictor,"sum_k autos_{k,i,t}",aforo,vehiculos-dia,ninguno,composicion (conteo)
+motos_suma,predictor,"sum_k motos_{k,i,t}",aforo,vehiculos-dia,ninguno,composicion (conteo)
+buses_suma,predictor,"sum_k buses_{k,i,t}",aforo,vehiculos-dia,ninguno,composicion (conteo)
+camiones_suma,predictor,"sum_k camiones_{k,i,t}",aforo,vehiculos-dia,ninguno,composicion (conteo)
+otros_suma,predictor,"sum_k otros_{k,i,t}",aforo,vehiculos-dia,ninguno,composicion (conteo)
+share_autos,predictor,autos_suma / tpd_suma  si tpd_suma > 0; NaN en otro caso,aforo,proporcion,ninguno,composicion
+share_motos,predictor,motos_suma / tpd_suma  si tpd_suma > 0; NaN en otro caso,aforo,proporcion,ninguno,composicion
+share_buses,predictor,buses_suma / tpd_suma  si tpd_suma > 0; NaN en otro caso,aforo,proporcion,ninguno,composicion
+share_camiones,predictor,camiones_suma / tpd_suma  si tpd_suma > 0; NaN en otro caso,aforo,proporcion,ninguno,composicion
+share_otros,predictor,otros_suma / tpd_suma  si tpd_suma > 0; NaN en otro caso,aforo,proporcion,ninguno,composicion
+tasa_siniestros,predictor,10000 * n_siniestros / tpd_suma  si tpd_suma > 0; NaN en otro caso,siniestralidad / aforo,siniestros por 10000 veh-dia,ninguno,predictor; NO forma parte del target
+tasa_heridos,predictor,10000 * n_heridos / tpd_suma  si tpd_suma > 0; NaN en otro caso,siniestralidad / aforo,heridos por 10000 veh-dia,ninguno,predictor; NO forma parte del target
+tasa_muertos,predictor,10000 * n_muertos / tpd_suma  si tpd_suma > 0; NaN en otro caso,siniestralidad / aforo,muertos por 10000 veh-dia,ninguno,predictor; NO forma parte del target
+precip_mm_acum,predictor,"precip_mm_media_{i,t} = (1/|E_{i,t}|) * sum_e sum_{minutos en t} max(p1_e, p2_e) con calidad==1. Media entre estaciones, no la suma (la suma escala con |E|).",pluviometria,mm / mes,ninguno,acumulado mensual representativo de la comuna
+n_minutos_lluvia_intensa,predictor,"sum_e #{minutos en t : max(p1_e,p2_e) >= 0.508 mm y calidad==1}. Renombrada desde n_eventos_lluvia_intensa: el agregado mensual no permite reconstruir dias-estacion; este conteo es de minutos, no de dias.",pluviometria,minutos intensos / mes,ninguno,no es n_dias_lluvia_intensa; umbral tesis 0.508 mm/min
+idx_habitat,predictor,"indice anual de la tesis (seccion 3.2.4), MinMax de deficit de habitat; repetido en los 12 meses del anio (supuesto ivc_anual_repetido_en_12_meses)",Tesis/indices_comunas.csv,"[0,1]",ninguno,NaN si el CSV de tesis aun no esta en RAW_DATA_DIR/Tesis
+idx_tejido_social,predictor,"indice anual de la tesis (seccion 3.2.4), MinMax de fragilidad del tejido social; repetido en los 12 meses del anio",Tesis/indices_comunas.csv,"[0,1]",ninguno,NaN si el CSV de tesis aun no esta en RAW_DATA_DIR/Tesis
+idx_pobreza,predictor,"indice anual de la tesis (seccion 3.2.4), MinMax de pobreza multidimensional; repetido en los 12 meses del anio",Tesis/indices_comunas.csv,"[0,1]",ninguno,NaN si el CSV de tesis aun no esta en RAW_DATA_DIR/Tesis
+lag_espacial_y,predictor,"lag_espacial_y_{i,t} = (sum_{j in N(i), y_{j,t-1} finito} w_ij * y_{j,t-1}) / (sum_{j in N(i), y_{j,t-1} finito} w_ij); W = Queen fila-estandarizada sobre las 21 unidades; t-1 = (anio, mes-1) o (anio-1, 12). Si ningun vecino tiene y en t-1: NaN. No se usa W y_t.",y_p85_congestion + Queen,adimensional,t-1 (espacial),evita circularidad contemporanea del rezago espacial
+mes_sin,predictor,sin(2 * pi * mes / 12),calendario,adimensional,ninguno,estacionalidad ciclica
+mes_cos,predictor,cos(2 * pi * mes / 12),calendario,adimensional,ninguno,estacionalidad ciclica

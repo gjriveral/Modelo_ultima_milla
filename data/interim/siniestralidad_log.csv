@@ -1,0 +1,5 @@
+﻿archivo,hoja,schema,filas_leidas,filas_validas,filas_descartadas,motivo,n
+datos anonimizados siniestralidad 2014-2025 (1).xlsx,siniestros,siniestros,467519,466914,605,comuna_no_normalizada,605
+datos anonimizados siniestralidad 2014-2025 (1).xlsx,victimas,hoja_no_siniestros,0,0,0,hoja_no_siniestros,1
+datos anonimizados siniestralidad 2014-2025 (1).xlsx,vehiculos,hoja_no_siniestros,0,0,0,hoja_no_siniestros,1
+_TOTAL,,,467519,466914,605,todas,607

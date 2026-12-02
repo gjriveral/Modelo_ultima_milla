@@ -1,0 +1,1511 @@
+﻿corredor,sentido,anio,mes,tv_tipico_mediana,n
+Autopista Sur,NS,2023,8,594.9,505
+Carrera 64C,NS,2023,8,389.7,505
+Carrera 64C,SN,2023,8,397.8,505
+Avenida 80,NS,2023,8,836.1,505
+Avenida 80,SN,2023,8,762.3,505
+Avenida Las Palmas,NS,2023,8,498.6,505
+Avenida Las Palmas,SN,2023,8,485.1,505
+Avenida El Poblado,NS,2023,8,581.4,505
+Avenida El Poblado,SN,2023,8,530.1,505
+Avenida Guayabal,NS,2023,8,599.4,505
+Avenida Guayabal,SN,2023,8,457.2,505
+Avenida 33,EW,2023,8,391.5,505
+Avenida 33,WE,2023,8,357.3,505
+Calle 30,WE,2023,8,468.0,505
+Calle 30,EW,2023,8,466.0,505
+Avenida San Juan,WE,2023,8,429.3,505
+Avenida San Juan,EW,2023,8,402.3,505
+Avenida Ferrocarril,NS,2023,8,390.6,505
+Avenida Ferrocarril,SN,2023,8,365.0,505
+Avenida Oriental,SN,2023,8,414.9,505
+Avenida Oriental,NS,2023,8,422.1,505
+Avenida Colombia,WE,2023,8,419.0,505
+Avenida Colombia,EW,2023,8,388.0,505
+Avenida Las Vegas,NS,2023,8,198.0,1010
+Avenida Las Vegas,SN,2023,8,215.1,1010
+Avenida Nutibara,SN,2023,8,235.8,505
+Avenida Nutibara,NS,2023,8,225.0,505
+Carrera 65,SN,2023,8,299.7,505
+Girardot,NS,2023,8,111.6,505
+Carrera 45 - El Palo,SN,2023,8,400.5,505
+Carrera 43 - Girardot,NS,2023,8,346.5,505
+Calle 44 - San Juan Calzada Sur,WE,2023,8,132.3,505
+Calle 44 - San Juan Calzada Norte,EW,2023,8,129.0,505
+Carrera 51 - Bolivar,NS,2023,8,138.6,505
+Carrera 50 - Palace,SN,2023,8,289.0,505
+Carrera 53 - Cundinamarca,SN,2023,8,108.9,505
+Carrera 54 - Cucuta,NS,2023,8,237.6,505
+Carrera 47 - Sucre,NS,2023,8,314.1,505
+Calle 48 - Pichincha,EW,2023,8,129.6,1010
+Calle 46 - Bombona,WE,2023,8,483.3,505
+Calle 54,EW,2023,8,292.5,505
+Avenida Ferrocarril Calzada este,SN,2023,8,153.0,505
+Avenida Ferrocarril Calzada oeste,NS,2023,8,187.2,505
+Av Oriental Calzada este,SN,2023,8,351.0,505
+Av Oriental Calzada oeste,NS,2023,8,402.0,505
+Calle 58 Av Oriental Calzada norte,EW,2023,8,81.9,505
+Calle 58 Av Oriental Calzada sur,WE,2023,8,92.7,505
+Calle 52 Av La Playa Calzada norte,EW,2023,8,325.0,505
+Calle 52 Av La Playa Calzada sur,WE,2023,8,103.5,505
+Av Primero de Mayo,EW,2023,8,80.1,505
+Calle 53 Avenida de Greiff,EW,2023,8,171.9,505
+Avenida Regional Paralela,NS,2023,8,478.8,505
+Avenida Regional Paralela,SN,2023,8,560.7,505
+Avenida Regional,SN,2023,8,342.0,505
+Avenida Regional,SN,2023,9,398.0,480
+Autopista Sur,NS,2023,9,535.0,480
+Carrera 64C,NS,2023,9,412.0,480
+Avenida 80,SN,2023,9,800.0,480
+Carrera 64C,SN,2023,9,437.0,480
+Avenida 80,NS,2023,9,821.0,480
+Avenida Las Palmas,SN,2023,9,515.0,480
+Avenida Las Palmas,NS,2023,9,574.0,480
+Avenida El Poblado,SN,2023,9,637.0,480
+Avenida Guayabal,NS,2023,9,652.0,480
+Avenida El Poblado,NS,2023,9,656.0,480
+Avenida Guayabal,SN,2023,9,502.0,480
+Avenida 33,EW,2023,9,431.0,480
+Calle 30,WE,2023,9,488.0,480
+Avenida 33,WE,2023,9,419.0,480
+Calle 30,EW,2023,9,466.0,480
+Avenida San Juan,WE,2023,9,465.0,480
+Avenida San Juan,EW,2023,9,425.0,480
+Avenida Ferrocarril,NS,2023,9,384.0,480
+Avenida Ferrocarril,SN,2023,9,366.0,480
+Avenida Oriental,SN,2023,9,418.0,480
+Avenida Oriental,NS,2023,9,408.0,480
+Avenida Colombia,EW,2023,9,390.0,480
+Avenida Colombia,WE,2023,9,415.0,480
+Avenida Nutibara,SN,2023,9,270.0,480
+Avenida Las Vegas,SN,2023,9,216.0,960
+Avenida Nutibara,NS,2023,9,265.0,480
+Avenida Las Vegas,NS,2023,9,199.5,960
+Carrera 65,SN,2023,9,344.0,480
+Girardot,NS,2023,9,119.0,480
+Calle 44 - San Juan Calzada Sur,WE,2023,9,143.0,480
+Carrera 45 - El Palo,SN,2023,9,429.0,480
+Carrera 43 - Girardot,NS,2023,9,388.0,480
+Carrera 51 - Bolivar,NS,2023,9,145.0,480
+Calle 44 - San Juan Calzada Norte,EW,2023,9,129.0,480
+Carrera 50 - Palace,SN,2023,9,290.0,480
+Carrera 53 - Cundinamarca,SN,2023,9,131.0,480
+Carrera 54 - Cucuta,NS,2023,9,289.0,480
+Carrera 47 - Sucre,NS,2023,9,317.0,480
+Calle 48 - Pichincha,EW,2023,9,168.5,960
+Calle 46 - Bombona,WE,2023,9,491.0,480
+Calle 54,EW,2023,9,305.0,480
+Avenida Ferrocarril Calzada este,SN,2023,9,150.0,480
+Av Oriental Calzada este,SN,2023,9,358.0,480
+Avenida Ferrocarril Calzada oeste,NS,2023,9,172.0,480
+Av Oriental Calzada oeste,NS,2023,9,399.0,480
+Calle 58 Av Oriental Calzada norte,EW,2023,9,120.0,480
+Calle 58 Av Oriental Calzada sur,WE,2023,9,132.0,480
+Calle 52 Av La Playa Calzada norte,EW,2023,9,326.0,479
+Calle 52 Av La Playa Calzada sur,WE,2023,9,118.0,479
+Av Primero de Mayo,EW,2023,9,84.0,479
+Calle 53 Avenida de Greiff,EW,2023,9,186.0,479
+Avenida Regional Paralela,NS,2023,9,488.0,479
+Avenida Regional Paralela,SN,2023,9,562.0,479
+Avenida Regional,SN,2023,11,402.0,469
+Carrera 64C,SN,2023,11,435.0,468
+Autopista Sur,NS,2023,11,541.0,468
+Carrera 64C,NS,2023,11,412.0,468
+Avenida 80,NS,2023,11,823.0,467
+Avenida 80,SN,2023,11,798.0,467
+Avenida Las Palmas,NS,2023,11,573.0,467
+Avenida El Poblado,NS,2023,11,656.0,467
+Avenida El Poblado,SN,2023,11,640.0,467
+Avenida Guayabal,NS,2023,11,483.0,467
+Avenida Guayabal,SN,2023,11,499.0,467
+Avenida Las Palmas,SN,2023,11,516.0,467
+Calle 30,WE,2023,11,493.0,466
+Calle 30,EW,2023,11,474.0,466
+Avenida 33,EW,2023,11,431.0,466
+Avenida 33,WE,2023,11,419.0,466
+Avenida San Juan,WE,2023,11,473.0,466
+Avenida San Juan,EW,2023,11,437.0,466
+Avenida Oriental,NS,2023,11,410.0,466
+Avenida Ferrocarril,SN,2023,11,368.0,466
+Avenida Oriental,SN,2023,11,419.0,466
+Avenida Ferrocarril,NS,2023,11,386.0,466
+Avenida Colombia,WE,2023,11,415.0,466
+Avenida Las Vegas,NS,2023,11,205.0,932
+Avenida Nutibara,SN,2023,11,265.0,466
+Avenida Nutibara,NS,2023,11,253.0,466
+Avenida Colombia,EW,2023,11,398.0,466
+Avenida Las Vegas,SN,2023,11,219.5,932
+Carrera 65,SN,2023,11,351.0,466
+Girardot,NS,2023,11,120.0,466
+Carrera 45 - El Palo,SN,2023,11,425.0,466
+Carrera 43 - Girardot,NS,2023,11,386.0,466
+Calle 44 - San Juan Calzada Sur,WE,2023,11,143.0,466
+Calle 44 - San Juan Calzada Norte,EW,2023,11,133.0,466
+Carrera 51 - Bolivar,NS,2023,11,145.0,466
+Carrera 50 - Palace,SN,2023,11,292.0,466
+Carrera 53 - Cundinamarca,SN,2023,11,131.0,466
+Carrera 54 - Cucuta,NS,2023,11,288.0,466
+Carrera 47 - Sucre,NS,2023,11,316.0,466
+Calle 46 - Bombona,WE,2023,11,497.0,466
+Calle 48 - Pichincha,EW,2023,11,169.0,932
+Calle 54,EW,2023,11,305.0,466
+Av Oriental Calzada este,SN,2023,11,360.0,466
+Av Oriental Calzada oeste,NS,2023,11,402.0,466
+Avenida Ferrocarril Calzada oeste,NS,2023,11,173.0,466
+Avenida Ferrocarril Calzada este,SN,2023,11,151.0,466
+Calle 52 Av La Playa Calzada norte,EW,2023,11,319.0,465
+Av Primero de Mayo,EW,2023,11,87.0,465
+Calle 53 Avenida de Greiff,EW,2023,11,186.0,465
+Calle 58 Av Oriental Calzada norte,EW,2023,11,121.0,466
+Calle 58 Av Oriental Calzada sur,WE,2023,11,130.0,465
+Calle 52 Av La Playa Calzada sur,WE,2023,11,119.0,465
+Avenida Regional Paralela,NS,2023,11,477.0,465
+Avenida Regional Paralela,SN,2023,11,564.0,465
+Avenida Regional,SN,2023,12,403.0,484
+Autopista Sur,NS,2023,12,544.0,484
+Carrera 64C,NS,2023,12,413.0,484
+Carrera 64C,SN,2023,12,436.0,484
+Avenida 80,NS,2023,12,831.0,484
+Avenida Las Palmas,SN,2023,12,519.0,484
+Avenida 80,SN,2023,12,806.0,484
+Avenida Las Palmas,NS,2023,12,576.0,484
+Avenida 33,EW,2023,12,430.0,484
+Avenida El Poblado,NS,2023,12,666.0,484
+Avenida El Poblado,SN,2023,12,647.0,484
+Avenida Guayabal,NS,2023,12,484.0,484
+Avenida Guayabal,SN,2023,12,497.0,484
+Avenida 33,WE,2023,12,421.0,484
+Avenida San Juan,WE,2023,12,477.0,484
+Calle 30,WE,2023,12,501.0,484
+Avenida San Juan,EW,2023,12,439.0,484
+Avenida Ferrocarril,NS,2023,12,388.0,484
+Calle 30,EW,2023,12,481.0,484
+Avenida Ferrocarril,SN,2023,12,375.0,484
+Avenida Colombia,EW,2023,12,400.0,484
+Avenida Oriental,SN,2023,12,421.0,484
+Avenida Oriental,NS,2023,12,414.0,484
+Avenida Colombia,WE,2023,12,417.0,484
+Avenida Las Vegas,NS,2023,12,209.5,968
+Avenida Las Vegas,SN,2023,12,222.0,968
+Avenida Nutibara,SN,2023,12,268.0,484
+Avenida Nutibara,NS,2023,12,253.0,484
+Carrera 65,SN,2023,12,352.0,484
+Calle 44 - San Juan Calzada Sur,WE,2023,12,148.0,483
+Girardot,NS,2023,12,121.0,484
+Carrera 45 - El Palo,SN,2023,12,429.0,484
+Carrera 43 - Girardot,NS,2023,12,393.0,483
+Calle 44 - San Juan Calzada Norte,EW,2023,12,132.0,483
+Carrera 51 - Bolivar,NS,2023,12,144.0,483
+Carrera 50 - Palace,SN,2023,12,292.0,483
+Carrera 53 - Cundinamarca,SN,2023,12,131.0,483
+Carrera 54 - Cucuta,NS,2023,12,288.0,483
+Carrera 47 - Sucre,NS,2023,12,317.0,483
+Avenida Ferrocarril Calzada oeste,NS,2023,12,174.0,482
+Calle 54,EW,2023,12,304.0,483
+Calle 48 - Pichincha,EW,2023,12,169.5,966
+Calle 46 - Bombona,WE,2023,12,496.0,483
+Avenida Ferrocarril Calzada este,SN,2023,12,153.0,483
+Calle 52 Av La Playa Calzada sur,WE,2023,12,120.0,482
+Calle 58 Av Oriental Calzada sur,WE,2023,12,131.0,482
+Av Oriental Calzada este,SN,2023,12,361.0,482
+Av Oriental Calzada oeste,NS,2023,12,408.0,482
+Calle 58 Av Oriental Calzada norte,EW,2023,12,121.0,482
+Calle 52 Av La Playa Calzada norte,EW,2023,12,326.0,482
+Av Primero de Mayo,EW,2023,12,83.0,482
+Calle 53 Avenida de Greiff,EW,2023,12,183.0,482
+Avenida Regional Paralela,NS,2023,12,477.0,482
+Avenida Regional Paralela,SN,2023,12,564.0,482
+Autopista Sur,NS,2024,1,562.0,489
+Carrera 64C,NS,2024,1,416.0,489
+Avenida Regional,SN,2024,1,406.0,489
+Avenida 80,SN,2024,1,807.0,488
+Avenida 80,NS,2024,1,839.0,489
+Carrera 64C,SN,2024,1,440.0,489
+Avenida Las Palmas,NS,2024,1,578.0,488
+Avenida Guayabal,NS,2024,1,482.0,488
+Avenida Las Palmas,SN,2024,1,522.5,488
+Avenida El Poblado,NS,2024,1,667.0,488
+Avenida El Poblado,SN,2024,1,657.0,488
+Avenida Guayabal,SN,2024,1,493.0,488
+Avenida San Juan,WE,2024,1,477.0,488
+Avenida 33,EW,2024,1,427.0,488
+Avenida 33,WE,2024,1,415.0,488
+Calle 30,WE,2024,1,505.0,488
+Calle 30,EW,2024,1,490.0,488
+Avenida San Juan,EW,2024,1,438.0,488
+Avenida Oriental,NS,2024,1,424.0,488
+Avenida Ferrocarril,NS,2024,1,393.0,488
+Avenida Ferrocarril,SN,2024,1,378.0,488
+Avenida Oriental,SN,2024,1,431.0,488
+Avenida Colombia,WE,2024,1,422.0,488
+Avenida Colombia,EW,2024,1,400.0,488
+Avenida Las Vegas,SN,2024,1,220.0,976
+Avenida Nutibara,SN,2024,1,269.0,488
+Avenida Nutibara,NS,2024,1,253.0,488
+Carrera 65,SN,2024,1,354.0,488
+Avenida Las Vegas,NS,2024,1,208.5,976
+Carrera 45 - El Palo,SN,2024,1,429.0,487
+Carrera 43 - Girardot,NS,2024,1,393.0,487
+Girardot,NS,2024,1,120.0,488
+Carrera 53 - Cundinamarca,SN,2024,1,131.0,487
+Calle 44 - San Juan Calzada Norte,EW,2024,1,132.0,487
+Carrera 51 - Bolivar,NS,2024,1,143.0,487
+Carrera 50 - Palace,SN,2024,1,291.0,487
+Calle 44 - San Juan Calzada Sur,WE,2024,1,150.0,487
+Carrera 54 - Cucuta,NS,2024,1,289.0,487
+Carrera 47 - Sucre,NS,2024,1,317.0,487
+Avenida Ferrocarril Calzada oeste,NS,2024,1,177.0,487
+Calle 48 - Pichincha,EW,2024,1,168.5,974
+Calle 46 - Bombona,WE,2024,1,505.0,487
+Calle 54,EW,2024,1,305.0,487
+Avenida Ferrocarril Calzada este,SN,2024,1,155.0,487
+Av Oriental Calzada este,SN,2024,1,372.0,486
+Av Oriental Calzada oeste,NS,2024,1,414.0,486
+Calle 58 Av Oriental Calzada norte,EW,2024,1,121.0,486
+Calle 58 Av Oriental Calzada sur,WE,2024,1,133.0,486
+Calle 52 Av La Playa Calzada norte,EW,2024,1,325.0,486
+Calle 52 Av La Playa Calzada sur,WE,2024,1,120.0,486
+Av Primero de Mayo,EW,2024,1,82.0,486
+Avenida Regional Paralela,SN,2024,1,572.0,486
+Calle 53 Avenida de Greiff,EW,2024,1,184.0,486
+Avenida Regional Paralela,NS,2024,1,479.0,486
+Avenida Regional,SN,2024,2,407.0,461
+Autopista Sur,NS,2024,2,548.0,461
+Carrera 64C,SN,2024,2,440.0,461
+Carrera 64C,NS,2024,2,415.0,461
+Avenida 80,NS,2024,2,829.0,461
+Avenida 80,SN,2024,2,804.0,461
+Avenida Las Palmas,SN,2024,2,520.0,461
+Avenida El Poblado,NS,2024,2,667.0,461
+Avenida Las Palmas,NS,2024,2,569.0,461
+Calle 30,WE,2024,2,499.0,460
+Avenida 33,WE,2024,2,410.0,460
+Avenida El Poblado,SN,2024,2,655.0,461
+Avenida Guayabal,NS,2024,2,482.0,461
+Avenida Guayabal,SN,2024,2,489.0,460
+Avenida 33,EW,2024,2,421.0,460
+Avenida San Juan,EW,2024,2,438.0,460
+Avenida San Juan,WE,2024,2,480.0,460
+Calle 30,EW,2024,2,484.0,460
+Avenida Ferrocarril,NS,2024,2,398.0,460
+Avenida Ferrocarril,SN,2024,2,374.0,460
+Avenida Oriental,SN,2024,2,422.0,460
+Avenida Nutibara,SN,2024,2,271.0,460
+Avenida Oriental,NS,2024,2,418.0,460
+Avenida Colombia,WE,2024,2,421.0,460
+Avenida Colombia,EW,2024,2,401.0,460
+Avenida Las Vegas,NS,2024,2,201.0,920
+Avenida Las Vegas,SN,2024,2,212.5,920
+Avenida Nutibara,NS,2024,2,254.0,460
+Carrera 65,SN,2024,2,356.0,460
+Carrera 45 - El Palo,SN,2024,2,426.0,460
+Girardot,NS,2024,2,114.0,460
+Carrera 43 - Girardot,NS,2024,2,387.0,460
+Calle 44 - San Juan Calzada Sur,WE,2024,2,151.0,460
+Calle 44 - San Juan Calzada Norte,EW,2024,2,137.0,460
+Calle 48 - Pichincha,EW,2024,2,171.0,920
+Carrera 51 - Bolivar,NS,2024,2,145.0,460
+Carrera 50 - Palace,SN,2024,2,291.0,460
+Carrera 53 - Cundinamarca,SN,2024,2,126.0,460
+Carrera 54 - Cucuta,NS,2024,2,289.0,460
+Carrera 47 - Sucre,NS,2024,2,326.0,460
+Av Oriental Calzada este,SN,2024,2,362.0,460
+Avenida Ferrocarril Calzada oeste,NS,2024,2,179.0,460
+Av Oriental Calzada oeste,NS,2024,2,405.0,460
+Calle 46 - Bombona,WE,2024,2,513.0,460
+Calle 54,EW,2024,2,306.0,460
+Avenida Ferrocarril Calzada este,SN,2024,2,156.0,460
+Calle 52 Av La Playa Calzada sur,WE,2024,2,119.0,460
+Calle 58 Av Oriental Calzada norte,EW,2024,2,121.0,460
+Calle 58 Av Oriental Calzada sur,WE,2024,2,135.0,460
+Calle 52 Av La Playa Calzada norte,EW,2024,2,321.0,460
+Calle 53 Avenida de Greiff,EW,2024,2,184.0,460
+Avenida Regional Paralela,NS,2024,2,484.0,459
+Av Primero de Mayo,EW,2024,2,80.0,460
+Avenida Regional Paralela,SN,2024,2,575.0,459
+Avenida Regional,SN,2024,3,407.0,496
+Autopista Sur,NS,2024,3,546.0,496
+Avenida 80,SN,2024,3,786.0,495
+Carrera 64C,SN,2024,3,437.0,495
+Avenida 80,NS,2024,3,814.0,495
+Carrera 64C,NS,2024,3,412.0,495
+Avenida Las Palmas,SN,2024,3,514.0,495
+Avenida El Poblado,SN,2024,3,648.0,495
+Avenida Guayabal,NS,2024,3,480.0,495
+Avenida Las Palmas,NS,2024,3,567.0,495
+Avenida El Poblado,NS,2024,3,659.0,495
+Avenida 33,EW,2024,3,415.0,495
+Calle 30,WE,2024,3,491.0,495
+Calle 30,EW,2024,3,483.0,495
+Avenida San Juan,WE,2024,3,479.0,495
+Avenida Guayabal,SN,2024,3,484.0,495
+Avenida 33,WE,2024,3,406.0,495
+Avenida San Juan,EW,2024,3,434.0,495
+Avenida Ferrocarril,SN,2024,3,369.0,495
+Avenida Oriental,NS,2024,3,409.0,495
+Avenida Colombia,WE,2024,3,414.0,495
+Avenida Oriental,SN,2024,3,413.0,495
+Avenida Ferrocarril,NS,2024,3,394.0,495
+Avenida Las Vegas,NS,2024,3,194.0,990
+Avenida Las Vegas,SN,2024,3,207.5,990
+Avenida Nutibara,NS,2024,3,256.0,495
+Avenida Nutibara,SN,2024,3,266.0,495
+Avenida Colombia,EW,2024,3,394.0,495
+Carrera 65,SN,2024,3,349.0,495
+Girardot,NS,2024,3,110.0,495
+Carrera 45 - El Palo,SN,2024,3,421.0,495
+Calle 44 - San Juan Calzada Norte,EW,2024,3,137.0,495
+Carrera 53 - Cundinamarca,SN,2024,3,124.0,494
+Carrera 50 - Palace,SN,2024,3,287.0,495
+Calle 44 - San Juan Calzada Sur,WE,2024,3,147.0,495
+Carrera 43 - Girardot,NS,2024,3,374.0,495
+Carrera 51 - Bolivar,NS,2024,3,146.0,495
+Calle 48 - Pichincha,EW,2024,3,170.5,986
+Carrera 54 - Cucuta,NS,2024,3,290.0,494
+Carrera 47 - Sucre,NS,2024,3,326.0,494
+Calle 46 - Bombona,WE,2024,3,516.0,493
+Calle 54,EW,2024,3,305.0,493
+Avenida Ferrocarril Calzada oeste,NS,2024,3,176.0,493
+Avenida Ferrocarril Calzada este,SN,2024,3,155.0,493
+Av Oriental Calzada este,SN,2024,3,354.0,493
+Av Oriental Calzada oeste,NS,2024,3,398.0,493
+Calle 58 Av Oriental Calzada norte,EW,2024,3,121.0,493
+Calle 52 Av La Playa Calzada norte,EW,2024,3,316.0,493
+Calle 58 Av Oriental Calzada sur,WE,2024,3,130.0,493
+Calle 52 Av La Playa Calzada sur,WE,2024,3,117.0,492
+Calle 53 Avenida de Greiff,EW,2024,3,183.0,492
+Avenida Regional Paralela,NS,2024,3,477.0,492
+Avenida Regional Paralela,SN,2024,3,573.0,491
+Av Primero de Mayo,EW,2024,3,78.0,492
+Avenida Regional,SN,2024,4,406.0,477
+Avenida 80,NS,2024,4,792.0,477
+Autopista Sur,NS,2024,4,528.0,477
+Carrera 64C,NS,2024,4,406.0,477
+Carrera 64C,SN,2024,4,431.0,477
+Avenida Las Palmas,NS,2024,4,562.0,477
+Avenida 80,SN,2024,4,774.0,477
+Avenida Las Palmas,SN,2024,4,506.0,477
+Avenida El Poblado,SN,2024,4,634.0,476
+Avenida Guayabal,NS,2024,4,477.0,476
+Avenida Guayabal,SN,2024,4,478.0,476
+Avenida El Poblado,NS,2024,4,646.0,476
+Avenida 33,EW,2024,4,408.0,476
+Calle 30,WE,2024,4,480.0,476
+Calle 30,EW,2024,4,476.0,476
+Avenida San Juan,WE,2024,4,474.0,476
+Avenida San Juan,EW,2024,4,420.0,476
+Avenida 33,WE,2024,4,397.0,476
+Avenida Ferrocarril,NS,2024,4,385.0,476
+Avenida Oriental,SN,2024,4,407.0,476
+Avenida Oriental,NS,2024,4,393.0,476
+Avenida Colombia,WE,2024,4,411.0,476
+Avenida Colombia,EW,2024,4,385.0,476
+Avenida Ferrocarril,SN,2024,4,370.0,476
+Avenida Las Vegas,NS,2024,4,190.5,952
+Carrera 65,SN,2024,4,338.0,476
+Avenida Nutibara,NS,2024,4,252.0,476
+Avenida Nutibara,SN,2024,4,260.0,476
+Avenida Las Vegas,SN,2024,4,205.5,952
+Girardot,NS,2024,4,108.0,476
+Carrera 45 - El Palo,SN,2024,4,417.0,476
+Calle 44 - San Juan Calzada Norte,EW,2024,4,132.0,476
+Calle 44 - San Juan Calzada Sur,WE,2024,4,144.0,476
+Carrera 50 - Palace,SN,2024,4,286.0,476
+Carrera 53 - Cundinamarca,SN,2024,4,125.0,476
+Carrera 43 - Girardot,NS,2024,4,360.0,476
+Carrera 51 - Bolivar,NS,2024,4,146.0,476
+Avenida Ferrocarril Calzada este,SN,2024,4,155.0,476
+Carrera 54 - Cucuta,NS,2024,4,287.0,476
+Carrera 47 - Sucre,NS,2024,4,320.0,476
+Calle 48 - Pichincha,EW,2024,4,169.5,952
+Calle 46 - Bombona,WE,2024,4,509.0,476
+Calle 54,EW,2024,4,300.0,476
+Calle 58 Av Oriental Calzada norte,EW,2024,4,121.0,476
+Calle 58 Av Oriental Calzada sur,WE,2024,4,127.0,476
+Calle 52 Av La Playa Calzada norte,EW,2024,4,315.0,476
+Avenida Ferrocarril Calzada oeste,NS,2024,4,170.0,476
+Av Oriental Calzada este,SN,2024,4,349.0,476
+Av Oriental Calzada oeste,NS,2024,4,385.0,476
+Avenida Regional Paralela,SN,2024,4,558.0,476
+Av Primero de Mayo,EW,2024,4,78.0,476
+Calle 52 Av La Playa Calzada sur,WE,2024,4,115.0,476
+Calle 53 Avenida de Greiff,EW,2024,4,181.0,476
+Avenida Regional Paralela,NS,2024,4,465.0,476
+Autopista Sur,NS,2024,5,510.0,496
+Avenida Regional,SN,2024,5,402.0,496
+Carrera 64C,NS,2024,5,401.0,496
+Carrera 64C,SN,2024,5,426.0,496
+Avenida 80,NS,2024,5,775.0,496
+Avenida Las Palmas,NS,2024,5,555.0,496
+Avenida Las Palmas,SN,2024,5,504.0,496
+Avenida 80,SN,2024,5,770.0,496
+Avenida El Poblado,SN,2024,5,620.0,496
+Avenida El Poblado,NS,2024,5,629.0,496
+Calle 30,EW,2024,5,469.0,496
+Avenida 33,WE,2024,5,385.0,496
+Avenida Guayabal,SN,2024,5,477.0,496
+Avenida 33,EW,2024,5,392.0,496
+Calle 30,WE,2024,5,475.0,496
+Avenida Guayabal,NS,2024,5,469.0,496
+Avenida San Juan,EW,2024,5,412.0,496
+Avenida Ferrocarril,NS,2024,5,373.0,496
+Avenida San Juan,WE,2024,5,464.0,496
+Avenida Ferrocarril,SN,2024,5,370.0,496
+Avenida Oriental,SN,2024,5,393.0,495
+Avenida Oriental,NS,2024,5,371.0,495
+Avenida Las Vegas,SN,2024,5,90.0,983
+Carrera 65,SN,2024,5,334.0,493
+Avenida Nutibara,NS,2024,5,244.0,493
+Avenida Las Vegas,NS,2024,5,91.0,985
+Avenida Colombia,WE,2024,5,403.0,495
+Avenida Colombia,EW,2024,5,382.0,495
+Avenida Nutibara,SN,2024,5,251.0,493
+Girardot,NS,2024,5,107.0,491
+Calle 44 - San Juan Calzada Norte,EW,2024,5,125.0,490
+Carrera 45 - El Palo,SN,2024,5,412.5,490
+Carrera 43 - Girardot,NS,2024,5,354.0,490
+Calle 44 - San Juan Calzada Sur,WE,2024,5,137.0,490
+Carrera 53 - Cundinamarca,SN,2024,5,128.0,490
+Carrera 51 - Bolivar,NS,2024,5,145.0,490
+Carrera 50 - Palace,SN,2024,5,275.0,490
+Carrera 54 - Cucuta,NS,2024,5,285.0,490
+Carrera 47 - Sucre,NS,2024,5,305.0,490
+Avenida Ferrocarril Calzada este,SN,2024,5,150.0,489
+Calle 48 - Pichincha,EW,2024,5,167.5,980
+Calle 46 - Bombona,WE,2024,5,482.0,490
+Calle 54,EW,2024,5,287.0,489
+Avenida Ferrocarril Calzada oeste,NS,2024,5,163.0,489
+Av Oriental Calzada este,SN,2024,5,335.0,489
+Calle 58 Av Oriental Calzada sur,WE,2024,5,126.0,488
+Av Oriental Calzada oeste,NS,2024,5,360.0,488
+Calle 52 Av La Playa Calzada norte,EW,2024,5,312.0,488
+Calle 58 Av Oriental Calzada norte,EW,2024,5,121.0,488
+Calle 52 Av La Playa Calzada sur,WE,2024,5,112.0,488
+Avenida Regional Paralela,SN,2024,5,551.0,488
+Av Primero de Mayo,EW,2024,5,76.0,488
+Calle 53 Avenida de Greiff,EW,2024,5,175.0,488
+Avenida Regional Paralela,NS,2024,5,459.0,488
+Avenida Regional,SN,2024,6,402.0,479
+Avenida 80,NS,2024,6,788.0,479
+Autopista Sur,NS,2024,6,523.0,479
+Carrera 64C,NS,2024,6,401.0,479
+Carrera 64C,SN,2024,6,427.0,479
+Avenida Las Palmas,SN,2024,6,511.0,477
+Avenida Las Palmas,NS,2024,6,563.0,477
+Avenida El Poblado,SN,2024,6,617.0,477
+Avenida 80,SN,2024,6,778.0,478
+Avenida El Poblado,NS,2024,6,626.0,477
+Avenida 33,WE,2024,6,373.0,477
+Avenida 33,EW,2024,6,384.0,477
+Calle 30,WE,2024,6,479.0,477
+Avenida Guayabal,NS,2024,6,472.0,477
+Avenida Guayabal,SN,2024,6,479.0,477
+Calle 30,EW,2024,6,475.0,477
+Avenida San Juan,WE,2024,6,461.0,477
+Avenida San Juan,EW,2024,6,416.0,477
+Avenida Ferrocarril,SN,2024,6,377.0,477
+Avenida Ferrocarril,NS,2024,6,384.0,477
+Avenida Oriental,NS,2024,6,371.0,477
+Avenida Oriental,SN,2024,6,392.0,477
+Avenida Las Vegas,NS,2024,6,199.0,954
+Avenida Nutibara,SN,2024,6,251.0,477
+Avenida Colombia,WE,2024,6,404.0,477
+Avenida Colombia,EW,2024,6,388.0,477
+Avenida Las Vegas,SN,2024,6,212.5,954
+Avenida Nutibara,NS,2024,6,243.0,477
+Carrera 65,SN,2024,6,337.0,477
+Girardot,NS,2024,6,115.0,477
+Carrera 43 - Girardot,NS,2024,6,360.0,477
+Carrera 45 - El Palo,SN,2024,6,412.0,477
+Calle 44 - San Juan Calzada Norte,EW,2024,6,126.0,477
+Carrera 51 - Bolivar,NS,2024,6,146.0,477
+Calle 44 - San Juan Calzada Sur,WE,2024,6,140.0,477
+Carrera 50 - Palace,SN,2024,6,258.0,477
+Carrera 54 - Cucuta,NS,2024,6,282.0,477
+Carrera 53 - Cundinamarca,SN,2024,6,126.0,477
+Carrera 47 - Sucre,NS,2024,6,300.0,477
+Calle 48 - Pichincha,EW,2024,6,164.0,954
+Calle 46 - Bombona,WE,2024,6,456.0,477
+Calle 54,EW,2024,6,283.0,477
+Avenida Ferrocarril Calzada oeste,NS,2024,6,168.0,477
+Avenida Ferrocarril Calzada este,SN,2024,6,152.0,477
+Av Oriental Calzada este,SN,2024,6,334.0,477
+Av Oriental Calzada oeste,NS,2024,6,362.0,476
+Calle 58 Av Oriental Calzada sur,WE,2024,6,126.0,476
+Calle 58 Av Oriental Calzada norte,EW,2024,6,121.0,476
+Calle 52 Av La Playa Calzada norte,EW,2024,6,311.0,476
+Calle 52 Av La Playa Calzada sur,WE,2024,6,110.0,476
+Av Primero de Mayo,EW,2024,6,73.0,476
+Calle 53 Avenida de Greiff,EW,2024,6,172.0,476
+Avenida Regional Paralela,NS,2024,6,460.0,476
+Avenida Regional Paralela,SN,2024,6,552.0,476
+Autopista Sur,NS,2024,7,524.0,495
+Avenida Regional,SN,2024,7,402.0,495
+Avenida 80,SN,2024,7,776.0,495
+Avenida 80,NS,2024,7,788.0,495
+Carrera 64C,SN,2024,7,426.0,495
+Carrera 64C,NS,2024,7,403.0,495
+Avenida El Poblado,NS,2024,7,623.0,495
+Avenida Guayabal,NS,2024,7,472.0,495
+Avenida Las Palmas,NS,2024,7,564.0,495
+Avenida Las Palmas,SN,2024,7,508.0,495
+Avenida El Poblado,SN,2024,7,615.0,495
+Calle 30,EW,2024,7,472.0,495
+Avenida 33,WE,2024,7,367.0,495
+Avenida Guayabal,SN,2024,7,479.0,495
+Avenida 33,EW,2024,7,376.0,495
+Calle 30,WE,2024,7,475.0,495
+Avenida Oriental,SN,2024,7,394.0,494
+Avenida San Juan,WE,2024,7,461.0,495
+Avenida San Juan,EW,2024,7,418.0,495
+Avenida Ferrocarril,NS,2024,7,384.0,495
+Avenida Ferrocarril,SN,2024,7,377.0,494
+Avenida Oriental,NS,2024,7,376.0,494
+Avenida Colombia,WE,2024,7,404.0,494
+Avenida Colombia,EW,2024,7,386.0,494
+Avenida Las Vegas,NS,2024,7,200.0,988
+Avenida Las Vegas,SN,2024,7,211.0,988
+Avenida Nutibara,SN,2024,7,251.0,494
+Avenida Nutibara,NS,2024,7,243.0,494
+Carrera 65,SN,2024,7,337.0,494
+Girardot,NS,2024,7,112.0,494
+Carrera 45 - El Palo,SN,2024,7,413.0,494
+Carrera 43 - Girardot,NS,2024,7,353.0,494
+Calle 44 - San Juan Calzada Sur,WE,2024,7,141.0,494
+Calle 44 - San Juan Calzada Norte,EW,2024,7,126.0,494
+Carrera 51 - Bolivar,NS,2024,7,146.0,494
+Carrera 50 - Palace,SN,2024,7,252.0,494
+Carrera 53 - Cundinamarca,SN,2024,7,126.0,494
+Carrera 54 - Cucuta,NS,2024,7,279.0,494
+Carrera 47 - Sucre,NS,2024,7,302.0,494
+Calle 48 - Pichincha,EW,2024,7,164.5,988
+Calle 46 - Bombona,WE,2024,7,454.0,494
+Calle 54,EW,2024,7,280.0,494
+Avenida Ferrocarril Calzada este,SN,2024,7,152.0,494
+Avenida Ferrocarril Calzada oeste,NS,2024,7,168.0,494
+Av Oriental Calzada este,SN,2024,7,335.0,494
+Av Oriental Calzada oeste,NS,2024,7,368.0,494
+Calle 52 Av La Playa Calzada norte,EW,2024,7,311.0,494
+Calle 52 Av La Playa Calzada sur,WE,2024,7,109.0,494
+Calle 58 Av Oriental Calzada norte,EW,2024,7,121.0,494
+Calle 58 Av Oriental Calzada sur,WE,2024,7,127.0,494
+Avenida Regional Paralela,SN,2024,7,554.0,494
+Av Primero de Mayo,EW,2024,7,71.0,494
+Calle 53 Avenida de Greiff,EW,2024,7,171.0,494
+Avenida Regional Paralela,NS,2024,7,464.0,494
+Avenida Regional,SN,2024,8,403.0,496
+Carrera 64C,NS,2024,8,406.0,496
+Autopista Sur,NS,2024,8,524.0,496
+Avenida 80,NS,2024,8,788.0,495
+Carrera 64C,SN,2024,8,429.0,495
+Avenida 80,SN,2024,8,776.0,495
+Avenida El Poblado,SN,2024,8,614.0,495
+Avenida Las Palmas,SN,2024,8,508.0,495
+Avenida El Poblado,NS,2024,8,620.0,495
+Avenida Las Palmas,NS,2024,8,567.0,495
+Avenida Guayabal,NS,2024,8,472.0,494
+Avenida 33,EW,2024,8,376.0,494
+Avenida 33,WE,2024,8,367.0,494
+Calle 30,WE,2024,8,470.0,494
+Avenida Guayabal,SN,2024,8,480.0,494
+Calle 30,EW,2024,8,477.0,494
+Avenida San Juan,WE,2024,8,471.0,494
+Avenida San Juan,EW,2024,8,423.0,494
+Avenida Ferrocarril,SN,2024,8,373.0,494
+Avenida Ferrocarril,NS,2024,8,383.0,494
+Avenida Oriental,SN,2024,8,394.0,494
+Avenida Colombia,WE,2024,8,403.0,494
+Avenida Oriental,NS,2024,8,381.0,494
+Avenida Las Vegas,NS,2024,8,93.0,987
+Avenida Colombia,EW,2024,8,385.0,494
+Avenida Las Vegas,SN,2024,8,90.0,987
+Avenida Nutibara,NS,2024,8,244.0,494
+Avenida Nutibara,SN,2024,8,252.0,494
+Carrera 65,SN,2024,8,335.0,494
+Girardot,NS,2024,8,110.0,493
+Carrera 45 - El Palo,SN,2024,8,404.0,493
+Calle 44 - San Juan Calzada Norte,EW,2024,8,127.0,493
+Carrera 51 - Bolivar,NS,2024,8,143.0,493
+Carrera 43 - Girardot,NS,2024,8,349.0,493
+Calle 44 - San Juan Calzada Sur,WE,2024,8,140.0,493
+Carrera 50 - Palace,SN,2024,8,250.0,493
+Carrera 54 - Cucuta,NS,2024,8,281.0,493
+Carrera 53 - Cundinamarca,SN,2024,8,126.0,493
+Carrera 47 - Sucre,NS,2024,8,294.0,493
+Avenida Ferrocarril Calzada oeste,NS,2024,8,168.0,493
+Calle 48 - Pichincha,EW,2024,8,162.0,986
+Calle 46 - Bombona,WE,2024,8,431.0,493
+Calle 54,EW,2024,8,274.0,493
+Avenida Ferrocarril Calzada este,SN,2024,8,150.0,493
+Av Oriental Calzada este,SN,2024,8,336.0,493
+Av Oriental Calzada oeste,NS,2024,8,370.0,493
+Av Primero de Mayo,EW,2024,8,69.0,493
+Calle 58 Av Oriental Calzada sur,WE,2024,8,126.0,493
+Calle 52 Av La Playa Calzada norte,EW,2024,8,302.0,493
+Calle 52 Av La Playa Calzada sur,WE,2024,8,107.0,493
+Calle 58 Av Oriental Calzada norte,EW,2024,8,120.0,493
+Avenida Regional Paralela,SN,2024,8,556.0,493
+Calle 53 Avenida de Greiff,EW,2024,8,171.0,493
+Avenida Regional Paralela,NS,2024,8,471.0,493
+Carrera 64C,NS,2024,9,407.0,404
+Avenida Regional,SN,2024,9,405.0,406
+Autopista Sur,NS,2024,9,533.0,404
+Avenida 80,SN,2024,9,773.0,402
+Avenida 80,NS,2024,9,785.0,404
+Avenida Las Palmas,NS,2024,9,568.0,402
+Carrera 64C,SN,2024,9,428.0,404
+Avenida El Poblado,SN,2024,9,607.0,402
+Avenida Guayabal,NS,2024,9,473.0,402
+Avenida Guayabal,SN,2024,9,485.0,402
+Avenida Las Palmas,SN,2024,9,511.0,402
+Avenida El Poblado,NS,2024,9,617.0,402
+Calle 30,WE,2024,9,469.0,402
+Calle 30,EW,2024,9,473.0,401
+Avenida San Juan,WE,2024,9,468.0,401
+Avenida San Juan,EW,2024,9,430.0,401
+Avenida 33,EW,2024,9,374.0,402
+Avenida 33,WE,2024,9,366.0,402
+Avenida Colombia,WE,2024,9,403.0,401
+Avenida Las Vegas,NS,2024,9,197.0,802
+Avenida Ferrocarril,NS,2024,9,386.0,401
+Avenida Ferrocarril,SN,2024,9,377.0,401
+Avenida Oriental,SN,2024,9,395.0,401
+Avenida Oriental,NS,2024,9,381.0,401
+Avenida Colombia,EW,2024,9,381.0,401
+Avenida Las Vegas,SN,2024,9,208.5,802
+Avenida Nutibara,SN,2024,9,251.0,401
+Avenida Nutibara,NS,2024,9,242.0,401
+Carrera 65,SN,2024,9,342.0,401
+Carrera 45 - El Palo,SN,2024,9,402.0,401
+Carrera 43 - Girardot,NS,2024,9,341.0,401
+Calle 44 - San Juan Calzada Sur,WE,2024,9,139.0,401
+Girardot,NS,2024,9,109.0,401
+Calle 44 - San Juan Calzada Norte,EW,2024,9,128.0,401
+Calle 48 - Pichincha,EW,2024,9,164.0,802
+Carrera 47 - Sucre,NS,2024,9,300.0,401
+Carrera 51 - Bolivar,NS,2024,9,142.0,401
+Carrera 54 - Cucuta,NS,2024,9,277.0,401
+Carrera 53 - Cundinamarca,SN,2024,9,125.0,401
+Carrera 50 - Palace,SN,2024,9,249.0,401
+Calle 54,EW,2024,9,274.0,401
+Avenida Ferrocarril Calzada oeste,NS,2024,9,170.0,401
+Av Oriental Calzada oeste,NS,2024,9,373.0,401
+Av Oriental Calzada este,SN,2024,9,337.0,401
+Calle 46 - Bombona,WE,2024,9,443.0,401
+Avenida Ferrocarril Calzada este,SN,2024,9,152.0,401
+Av Primero de Mayo,EW,2024,9,69.0,401
+Calle 52 Av La Playa Calzada sur,WE,2024,9,102.0,401
+Calle 53 Avenida de Greiff,EW,2024,9,170.0,401
+Avenida Regional Paralela,NS,2024,9,476.0,401
+Calle 58 Av Oriental Calzada norte,EW,2024,9,120.0,401
+Calle 58 Av Oriental Calzada sur,WE,2024,9,126.0,401
+Calle 52 Av La Playa Calzada norte,EW,2024,9,298.0,401
+Avenida Regional Paralela,SN,2024,9,561.0,401
+Avenida Regional,SN,2024,10,405.0,429
+Carrera 64C,NS,2024,10,403.0,423
+Autopista Sur,NS,2024,10,529.0,423
+Carrera 64C,SN,2024,10,425.0,423
+Avenida 80,NS,2024,10,783.0,423
+Avenida Las Palmas,SN,2024,10,509.0,422
+Avenida 80,SN,2024,10,773.0,422
+Avenida Las Palmas,NS,2024,10,567.0,422
+Avenida Guayabal,NS,2024,10,470.0,422
+Avenida 33,EW,2024,10,374.0,422
+Avenida El Poblado,NS,2024,10,615.0,422
+Avenida El Poblado,SN,2024,10,602.0,422
+Avenida Guayabal,SN,2024,10,484.0,422
+Avenida San Juan,WE,2024,10,468.0,422
+Avenida 33,WE,2024,10,363.0,422
+Calle 30,WE,2024,10,468.0,422
+Calle 30,EW,2024,10,473.0,422
+Avenida Ferrocarril,NS,2024,10,379.0,422
+Avenida Ferrocarril,SN,2024,10,374.0,422
+Avenida Oriental,SN,2024,10,392.0,422
+Avenida San Juan,EW,2024,10,427.0,422
+Avenida Colombia,EW,2024,10,382.0,422
+Avenida Las Vegas,NS,2024,10,89.0,842
+Avenida Las Vegas,SN,2024,10,87.0,842
+Avenida Oriental,NS,2024,10,374.0,422
+Avenida Colombia,WE,2024,10,402.0,422
+Avenida Nutibara,SN,2024,10,249.0,421
+Avenida Nutibara,NS,2024,10,239.0,421
+Carrera 65,SN,2024,10,343.0,421
+Girardot,NS,2024,10,112.0,420
+Carrera 45 - El Palo,SN,2024,10,396.0,420
+Carrera 43 - Girardot,NS,2024,10,385.0,420
+Calle 44 - San Juan Calzada Sur,WE,2024,10,137.0,420
+Calle 44 - San Juan Calzada Norte,EW,2024,10,128.0,420
+Carrera 51 - Bolivar,NS,2024,10,142.0,420
+Carrera 50 - Palace,SN,2024,10,248.0,420
+Carrera 53 - Cundinamarca,SN,2024,10,124.0,420
+Calle 48 - Pichincha,EW,2024,10,152.5,840
+Carrera 54 - Cucuta,NS,2024,10,276.0,420
+Carrera 47 - Sucre,NS,2024,10,303.0,420
+Calle 46 - Bombona,WE,2024,10,431.0,420
+Calle 54,EW,2024,10,271.0,420
+Av Oriental Calzada este,SN,2024,10,333.0,420
+Av Oriental Calzada oeste,NS,2024,10,361.0,420
+Avenida Ferrocarril Calzada oeste,NS,2024,10,167.0,420
+Avenida Ferrocarril Calzada este,SN,2024,10,151.0,420
+Calle 58 Av Oriental Calzada norte,EW,2024,10,121.0,420
+Calle 58 Av Oriental Calzada sur,WE,2024,10,126.0,420
+Calle 52 Av La Playa Calzada norte,EW,2024,10,282.0,420
+Calle 52 Av La Playa Calzada sur,WE,2024,10,101.0,420
+Av Primero de Mayo,EW,2024,10,69.0,420
+Calle 53 Avenida de Greiff,EW,2024,10,173.0,420
+Avenida Regional Paralela,NS,2024,10,471.0,420
+Avenida Regional Paralela,SN,2024,10,556.0,420
+Avenida Regional,SN,2024,11,405.0,480
+Autopista Sur,NS,2024,11,532.0,480
+Carrera 64C,SN,2024,11,426.0,480
+Carrera 64C,NS,2024,11,403.0,480
+Avenida 80,NS,2024,11,785.0,480
+Avenida 80,SN,2024,11,898.5,480
+Avenida Las Palmas,SN,2024,11,508.0,480
+Avenida Las Palmas,NS,2024,11,568.0,480
+Avenida El Poblado,SN,2024,11,603.0,480
+Avenida Guayabal,NS,2024,11,471.0,480
+Avenida El Poblado,NS,2024,11,617.0,480
+Avenida 33,EW,2024,11,374.0,480
+Avenida Guayabal,SN,2024,11,486.0,480
+Calle 30,WE,2024,11,473.0,480
+Avenida 33,WE,2024,11,362.0,480
+Avenida San Juan,EW,2024,11,427.0,480
+Calle 30,EW,2024,11,475.0,480
+Avenida San Juan,WE,2024,11,466.0,480
+Avenida Colombia,WE,2024,11,402.0,480
+Avenida Ferrocarril,NS,2024,11,381.0,480
+Avenida Ferrocarril,SN,2024,11,374.0,480
+Avenida Oriental,SN,2024,11,396.0,480
+Avenida Colombia,EW,2024,11,382.0,480
+Avenida Oriental,NS,2024,11,373.0,480
+Avenida Las Vegas,NS,2024,11,201.5,960
+Carrera 65,SN,2024,11,344.0,480
+Avenida Nutibara,NS,2024,11,242.0,480
+Avenida Nutibara,SN,2024,11,250.0,480
+Avenida Las Vegas,SN,2024,11,208.5,960
+Girardot,NS,2024,11,112.0,480
+Carrera 45 - El Palo,SN,2024,11,400.0,480
+Carrera 43 - Girardot,NS,2024,11,334.0,480
+Calle 44 - San Juan Calzada Sur,WE,2024,11,137.0,480
+Calle 44 - San Juan Calzada Norte,EW,2024,11,128.0,480
+Carrera 51 - Bolivar,NS,2024,11,143.0,480
+Carrera 50 - Palace,SN,2024,11,249.0,480
+Carrera 53 - Cundinamarca,SN,2024,11,124.0,480
+Carrera 54 - Cucuta,NS,2024,11,278.0,480
+Carrera 47 - Sucre,NS,2024,11,303.0,480
+Calle 46 - Bombona,WE,2024,11,431.0,480
+Avenida Ferrocarril Calzada este,SN,2024,11,152.0,480
+Calle 48 - Pichincha,EW,2024,11,151.0,960
+Calle 54,EW,2024,11,276.0,480
+Av Oriental Calzada este,SN,2024,11,335.0,480
+Avenida Ferrocarril Calzada oeste,NS,2024,11,169.0,480
+Av Oriental Calzada oeste,NS,2024,11,364.0,480
+Calle 58 Av Oriental Calzada norte,EW,2024,11,123.0,480
+Calle 58 Av Oriental Calzada sur,WE,2024,11,126.0,480
+Calle 52 Av La Playa Calzada norte,EW,2024,11,293.0,480
+Av Primero de Mayo,EW,2024,11,69.0,480
+Calle 53 Avenida de Greiff,EW,2024,11,175.0,480
+Avenida Regional Paralela,NS,2024,11,474.0,480
+Avenida Regional Paralela,SN,2024,11,557.0,480
+Calle 52 Av La Playa Calzada sur,WE,2024,11,101.0,480
+Avenida Regional,SN,2024,12,405.0,493
+Autopista Sur,NS,2024,12,532.0,493
+Avenida 80,NS,2024,12,786.0,493
+Carrera 64C,NS,2024,12,402.0,493
+Carrera 64C,SN,2024,12,425.0,493
+Avenida Las Palmas,NS,2024,12,569.0,493
+Avenida 80,SN,2024,12,772.0,493
+Avenida El Poblado,SN,2024,12,606.0,493
+Avenida Las Palmas,SN,2024,12,508.0,493
+Avenida El Poblado,NS,2024,12,619.0,493
+Avenida Guayabal,NS,2024,12,477.0,493
+Avenida Guayabal,SN,2024,12,491.0,493
+Avenida 33,EW,2024,12,374.0,493
+Avenida 33,WE,2024,12,365.0,493
+Calle 30,WE,2024,12,478.0,493
+Calle 30,EW,2024,12,504.0,493
+Avenida San Juan,EW,2024,12,430.0,493
+Avenida Ferrocarril,NS,2024,12,378.0,493
+Avenida Ferrocarril,SN,2024,12,374.0,493
+Avenida San Juan,WE,2024,12,468.0,493
+Avenida Oriental,SN,2024,12,395.0,493
+Avenida Las Vegas,NS,2024,12,205.0,986
+Avenida Colombia,EW,2024,12,383.0,493
+Avenida Colombia,WE,2024,12,401.0,493
+Avenida Oriental,NS,2024,12,373.0,493
+Avenida Las Vegas,SN,2024,12,211.0,986
+Avenida Nutibara,SN,2024,12,250.0,493
+Carrera 65,SN,2024,12,347.0,493
+Avenida Nutibara,NS,2024,12,243.0,493
+Girardot,NS,2024,12,113.0,493
+Carrera 50 - Palace,SN,2024,12,248.0,493
+Calle 44 - San Juan Calzada Sur,WE,2024,12,139.0,493
+Carrera 51 - Bolivar,NS,2024,12,143.0,493
+Calle 44 - San Juan Calzada Norte,EW,2024,12,127.0,493
+Carrera 45 - El Palo,SN,2024,12,396.0,493
+Carrera 43 - Girardot,NS,2024,12,362.0,493
+Calle 48 - Pichincha,EW,2024,12,166.0,986
+Carrera 47 - Sucre,NS,2024,12,305.0,493
+Carrera 53 - Cundinamarca,SN,2024,12,124.0,493
+Carrera 54 - Cucuta,NS,2024,12,276.0,493
+Avenida Ferrocarril Calzada este,SN,2024,12,152.0,493
+Avenida Ferrocarril Calzada oeste,NS,2024,12,168.0,493
+Av Oriental Calzada este,SN,2024,12,335.0,493
+Calle 46 - Bombona,WE,2024,12,432.0,493
+Calle 54,EW,2024,12,278.0,493
+Calle 58 Av Oriental Calzada norte,EW,2024,12,123.0,493
+Calle 58 Av Oriental Calzada sur,WE,2024,12,125.0,493
+Calle 52 Av La Playa Calzada norte,EW,2024,12,295.0,493
+Calle 52 Av La Playa Calzada sur,WE,2024,12,101.0,493
+Av Primero de Mayo,EW,2024,12,71.0,493
+Av Oriental Calzada oeste,NS,2024,12,364.0,493
+Avenida Regional Paralela,SN,2024,12,556.0,493
+Calle 53 Avenida de Greiff,EW,2024,12,176.0,493
+Avenida Regional Paralela,NS,2024,12,465.0,493
+Avenida Regional,SN,2025,4,412.0,396
+Autopista Sur,NS,2025,4,740.0,396
+Carrera 64C,SN,2025,4,427.0,396
+Carrera 64C,NS,2025,4,403.0,396
+Avenida Las Palmas,NS,2025,4,565.0,396
+Avenida 80,NS,2025,4,774.0,396
+Avenida 80,SN,2025,4,769.0,396
+Avenida Guayabal,SN,2025,4,511.0,396
+Avenida Las Palmas,SN,2025,4,505.0,396
+Avenida El Poblado,NS,2025,4,621.0,396
+Avenida El Poblado,SN,2025,4,607.0,396
+Avenida Guayabal,NS,2025,4,479.0,396
+Avenida 33,EW,2025,4,367.0,396
+Avenida 33,WE,2025,4,357.0,396
+Calle 30,WE,2025,4,486.0,396
+Avenida Ferrocarril,NS,2025,4,379.0,396
+Avenida San Juan,EW,2025,4,424.0,396
+Avenida San Juan,WE,2025,4,467.0,396
+Calle 30,EW,2025,4,477.0,396
+Avenida Ferrocarril,SN,2025,4,368.0,396
+Avenida Colombia,WE,2025,4,399.0,396
+Avenida Colombia,EW,2025,4,381.0,396
+Avenida Oriental,NS,2025,4,358.0,396
+Avenida Oriental,SN,2025,4,404.0,396
+Avenida Las Vegas,SN,2025,4,202.0,792
+Avenida Las Vegas,NS,2025,4,196.5,792
+Avenida Nutibara,NS,2025,4,244.0,396
+Avenida Nutibara,SN,2025,4,247.0,396
+Carrera 65,SN,2025,4,345.0,396
+Carrera 43 - Girardot,NS,2025,4,334.0,396
+Carrera 45 - El Palo,SN,2025,4,393.0,396
+Girardot,NS,2025,4,113.0,396
+Carrera 53 - Cundinamarca,SN,2025,4,124.0,396
+Carrera 54 - Cucuta,NS,2025,4,284.0,396
+Carrera 51 - Bolivar,NS,2025,4,141.0,396
+Calle 44 - San Juan Calzada Sur,WE,2025,4,139.0,396
+Calle 44 - San Juan Calzada Norte,EW,2025,4,133.0,396
+Carrera 50 - Palace,SN,2025,4,259.0,396
+Calle 54,EW,2025,4,280.0,396
+Carrera 47 - Sucre,NS,2025,4,294.0,396
+Calle 48 - Pichincha,EW,2025,4,167.0,792
+Calle 46 - Bombona,WE,2025,4,451.0,396
+Av Oriental Calzada oeste,NS,2025,4,346.0,396
+Av Oriental Calzada este,SN,2025,4,343.0,396
+Avenida Ferrocarril Calzada oeste,NS,2025,4,166.0,396
+Avenida Ferrocarril Calzada este,SN,2025,4,152.0,396
+Av Primero de Mayo,EW,2025,4,71.0,396
+Calle 58 Av Oriental Calzada norte,EW,2025,4,124.0,396
+Calle 58 Av Oriental Calzada sur,WE,2025,4,128.0,396
+Calle 52 Av La Playa Calzada norte,EW,2025,4,298.0,396
+Calle 52 Av La Playa Calzada sur,WE,2025,4,103.0,396
+Avenida Regional Paralela,SN,2025,4,567.0,396
+Avenida Regional Paralela,NS,2025,4,470.0,396
+Calle 53 Avenida de Greiff,EW,2025,4,180.0,396
+Avenida Regional,SN,2025,5,407.0,429
+Autopista Sur,NS,2025,5,517.0,429
+Carrera 64C,SN,2025,5,426.0,429
+Carrera 64C,NS,2025,5,397.0,429
+Avenida 80,NS,2025,5,768.0,429
+Avenida 80,SN,2025,5,765.0,429
+Avenida El Poblado,NS,2025,5,611.0,429
+Avenida Las Palmas,NS,2025,5,562.0,429
+Avenida Las Palmas,SN,2025,5,502.0,429
+Avenida 33,EW,2025,5,368.0,429
+Avenida Guayabal,SN,2025,5,495.0,429
+Avenida Guayabal,NS,2025,5,477.0,429
+Avenida El Poblado,SN,2025,5,597.0,429
+Calle 30,WE,2025,5,478.0,429
+Avenida 33,WE,2025,5,354.0,429
+Calle 30,EW,2025,5,469.0,429
+Avenida San Juan,EW,2025,5,416.0,429
+Avenida San Juan,WE,2025,5,459.0,429
+Avenida Oriental,SN,2025,5,388.0,429
+Avenida Ferrocarril,SN,2025,5,360.0,429
+Avenida Ferrocarril,NS,2025,5,371.0,429
+Avenida Oriental,NS,2025,5,351.0,429
+Avenida Colombia,WE,2025,5,395.0,428
+Avenida Las Vegas,SN,2025,5,203.0,856
+Avenida Colombia,EW,2025,5,377.0,428
+Avenida Las Vegas,NS,2025,5,199.0,856
+Avenida Nutibara,SN,2025,5,246.0,428
+Avenida Nutibara,NS,2025,5,241.0,428
+Carrera 65,SN,2025,5,335.0,428
+Girardot,NS,2025,5,112.0,428
+Carrera 45 - El Palo,SN,2025,5,388.0,428
+Carrera 43 - Girardot,NS,2025,5,328.0,428
+Carrera 51 - Bolivar,NS,2025,5,141.0,428
+Carrera 50 - Palace,SN,2025,5,255.0,428
+Carrera 53 - Cundinamarca,SN,2025,5,125.0,428
+Carrera 54 - Cucuta,NS,2025,5,283.0,427
+Calle 44 - San Juan Calzada Sur,WE,2025,5,136.0,428
+Calle 44 - San Juan Calzada Norte,EW,2025,5,125.0,428
+Carrera 47 - Sucre,NS,2025,5,292.0,427
+Calle 48 - Pichincha,EW,2025,5,165.5,854
+Calle 46 - Bombona,WE,2025,5,436.0,427
+Calle 54,EW,2025,5,276.0,427
+Avenida Ferrocarril Calzada oeste,NS,2025,5,162.0,427
+Avenida Ferrocarril Calzada este,SN,2025,5,145.0,427
+Av Oriental Calzada este,SN,2025,5,328.0,427
+Av Oriental Calzada oeste,NS,2025,5,341.0,427
+Calle 58 Av Oriental Calzada norte,EW,2025,5,123.0,427
+Calle 58 Av Oriental Calzada sur,WE,2025,5,125.0,427
+Calle 52 Av La Playa Calzada sur,WE,2025,5,104.0,427
+Calle 52 Av La Playa Calzada norte,EW,2025,5,294.0,427
+Av Primero de Mayo,EW,2025,5,71.0,427
+Calle 53 Avenida de Greiff,EW,2025,5,179.0,426
+Avenida Regional Paralela,SN,2025,5,562.0,426
+Avenida Regional Paralela,NS,2025,5,464.0,426
+Autopista Sur,NS,2025,6,528.0,433
+Avenida Regional,SN,2025,6,406.0,433
+Carrera 64C,SN,2025,6,427.0,433
+Avenida 80,NS,2025,6,770.0,433
+Carrera 64C,NS,2025,6,397.0,433
+Avenida Las Palmas,NS,2025,6,567.0,433
+Avenida Las Palmas,SN,2025,6,509.0,433
+Avenida 80,SN,2025,6,765.0,433
+Avenida Guayabal,SN,2025,6,494.0,432
+Avenida El Poblado,SN,2025,6,599.0,432
+Avenida Guayabal,NS,2025,6,484.0,432
+Avenida El Poblado,NS,2025,6,619.0,433
+Avenida 33,WE,2025,6,355.0,432
+Avenida 33,EW,2025,6,371.0,432
+Calle 30,WE,2025,6,477.0,432
+Calle 30,EW,2025,6,472.0,432
+Avenida Ferrocarril,SN,2025,6,359.0,432
+Avenida San Juan,WE,2025,6,458.0,432
+Avenida San Juan,EW,2025,6,416.0,432
+Avenida Oriental,SN,2025,6,390.0,432
+Avenida Ferrocarril,NS,2025,6,376.0,432
+Avenida Colombia,EW,2025,6,380.0,432
+Avenida Oriental,NS,2025,6,353.0,432
+Avenida Las Vegas,NS,2025,6,203.5,864
+Avenida Colombia,WE,2025,6,394.0,432
+Avenida Las Vegas,SN,2025,6,205.0,864
+Carrera 65,SN,2025,6,341.0,432
+Avenida Nutibara,NS,2025,6,242.0,432
+Avenida Nutibara,SN,2025,6,247.0,432
+Girardot,NS,2025,6,113.0,432
+Carrera 45 - El Palo,SN,2025,6,390.0,432
+Carrera 43 - Girardot,NS,2025,6,329.0,432
+Calle 44 - San Juan Calzada Sur,WE,2025,6,137.0,432
+Calle 44 - San Juan Calzada Norte,EW,2025,6,125.0,432
+Carrera 51 - Bolivar,NS,2025,6,141.0,432
+Carrera 50 - Palace,SN,2025,6,255.0,432
+Carrera 53 - Cundinamarca,SN,2025,6,125.0,432
+Carrera 54 - Cucuta,NS,2025,6,286.0,432
+Carrera 47 - Sucre,NS,2025,6,296.0,432
+Calle 48 - Pichincha,EW,2025,6,163.0,864
+Calle 46 - Bombona,WE,2025,6,432.0,432
+Calle 54,EW,2025,6,278.0,432
+Avenida Ferrocarril Calzada este,SN,2025,6,146.0,432
+Avenida Ferrocarril Calzada oeste,NS,2025,6,164.0,432
+Calle 58 Av Oriental Calzada sur,WE,2025,6,127.0,432
+Av Oriental Calzada este,SN,2025,6,330.0,432
+Av Oriental Calzada oeste,NS,2025,6,345.0,432
+Calle 58 Av Oriental Calzada norte,EW,2025,6,123.0,432
+Calle 52 Av La Playa Calzada sur,WE,2025,6,104.0,432
+Calle 52 Av La Playa Calzada norte,EW,2025,6,295.0,432
+Av Primero de Mayo,EW,2025,6,71.0,432
+Calle 53 Avenida de Greiff,EW,2025,6,179.0,432
+Avenida Regional Paralela,SN,2025,6,561.0,432
+Avenida Regional Paralela,NS,2025,6,465.0,432
+Avenida Regional,SN,2025,7,406.0,452
+Autopista Sur,NS,2025,7,743.0,452
+Carrera 64C,SN,2025,7,428.0,452
+Carrera 64C,NS,2025,7,401.0,452
+Avenida 80,NS,2025,7,789.0,452
+Avenida 80,SN,2025,7,775.0,452
+Avenida Las Palmas,NS,2025,7,577.0,452
+Avenida El Poblado,NS,2025,7,624.0,452
+Avenida Las Palmas,SN,2025,7,513.0,452
+Avenida 33,EW,2025,7,379.0,452
+Avenida Guayabal,SN,2025,7,493.0,452
+Avenida Guayabal,NS,2025,7,485.0,452
+Avenida El Poblado,SN,2025,7,606.0,452
+Calle 30,EW,2025,7,479.0,452
+Avenida 33,WE,2025,7,362.0,452
+Avenida San Juan,EW,2025,7,424.0,452
+Avenida San Juan,WE,2025,7,463.0,452
+Calle 30,WE,2025,7,477.0,452
+Avenida Ferrocarril,NS,2025,7,384.0,452
+Avenida Ferrocarril,SN,2025,7,367.0,452
+Avenida Oriental,SN,2025,7,397.0,452
+Avenida Oriental,NS,2025,7,356.0,452
+Avenida Colombia,WE,2025,7,396.0,452
+Avenida Colombia,EW,2025,7,396.0,452
+Avenida Las Vegas,SN,2025,7,88.0,903
+Avenida Nutibara,SN,2025,7,250.0,452
+Avenida Nutibara,NS,2025,7,245.0,452
+Avenida Las Vegas,NS,2025,7,94.0,903
+Carrera 65,SN,2025,7,341.0,452
+Carrera 45 - El Palo,SN,2025,7,390.0,451
+Girardot,NS,2025,7,114.0,451
+Carrera 43 - Girardot,NS,2025,7,335.0,451
+Calle 44 - San Juan Calzada Sur,WE,2025,7,141.0,451
+Calle 44 - San Juan Calzada Norte,EW,2025,7,127.0,451
+Carrera 50 - Palace,SN,2025,7,254.0,451
+Carrera 54 - Cucuta,NS,2025,7,284.0,451
+Carrera 51 - Bolivar,NS,2025,7,140.0,451
+Carrera 53 - Cundinamarca,SN,2025,7,125.0,451
+Avenida Ferrocarril Calzada este,SN,2025,7,148.0,451
+Carrera 47 - Sucre,NS,2025,7,302.0,451
+Calle 48 - Pichincha,EW,2025,7,163.5,902
+Calle 46 - Bombona,WE,2025,7,431.0,451
+Calle 54,EW,2025,7,277.0,451
+Calle 58 Av Oriental Calzada sur,WE,2025,7,127.0,451
+Av Oriental Calzada oeste,NS,2025,7,345.0,451
+Av Oriental Calzada este,SN,2025,7,336.0,451
+Avenida Ferrocarril Calzada oeste,NS,2025,7,168.0,451
+Calle 58 Av Oriental Calzada norte,EW,2025,7,124.0,451
+Calle 52 Av La Playa Calzada norte,EW,2025,7,297.0,451
+Av Primero de Mayo,EW,2025,7,71.0,451
+Calle 53 Avenida de Greiff,EW,2025,7,181.0,451
+Calle 52 Av La Playa Calzada sur,WE,2025,7,105.0,451
+Avenida Regional Paralela,NS,2025,7,465.0,451
+Avenida Regional Paralela,SN,2025,7,563.0,451
+Avenida Regional,SN,2025,8,477.0,349
+Autopista Sur,NS,2025,8,530.0,349
+Carrera 64C,NS,2025,8,403.0,349
+Avenida 80,SN,2025,8,777.0,348
+Carrera 64C,SN,2025,8,433.0,348
+Avenida 80,NS,2025,8,781.0,348
+Avenida Las Palmas,SN,2025,8,516.0,348
+Avenida El Poblado,NS,2025,8,620.0,348
+Avenida Las Palmas,NS,2025,8,576.0,348
+Avenida Guayabal,NS,2025,8,482.0,348
+Avenida Guayabal,SN,2025,8,492.0,348
+Avenida El Poblado,SN,2025,8,602.0,348
+Avenida 33,EW,2025,8,379.0,348
+Avenida 33,WE,2025,8,360.0,348
+Calle 30,EW,2025,8,477.0,348
+Avenida San Juan,WE,2025,8,461.0,348
+Calle 30,WE,2025,8,467.0,348
+Avenida Oriental,SN,2025,8,393.0,348
+Avenida Colombia,WE,2025,8,396.0,348
+Avenida San Juan,EW,2025,8,431.0,348
+Avenida Ferrocarril,NS,2025,8,381.0,348
+Avenida Ferrocarril,SN,2025,8,367.0,348
+Avenida Oriental,NS,2025,8,351.0,348
+Avenida Las Vegas,SN,2025,8,88.0,695
+Avenida Colombia,EW,2025,8,404.0,348
+Avenida Las Vegas,NS,2025,8,93.0,695
+Avenida Nutibara,SN,2025,8,257.0,347
+Carrera 65,SN,2025,8,340.0,347
+Avenida Nutibara,NS,2025,8,248.0,347
+Girardot,NS,2025,8,109.0,347
+Carrera 43 - Girardot,NS,2025,8,331.0,347
+Calle 44 - San Juan Calzada Norte,EW,2025,8,127.0,347
+Carrera 45 - El Palo,SN,2025,8,391.0,347
+Calle 44 - San Juan Calzada Sur,WE,2025,8,139.0,347
+Carrera 54 - Cucuta,NS,2025,8,285.0,347
+Carrera 51 - Bolivar,NS,2025,8,140.0,347
+Carrera 50 - Palace,SN,2025,8,254.0,347
+Carrera 53 - Cundinamarca,SN,2025,8,125.0,347
+Carrera 47 - Sucre,NS,2025,8,298.0,347
+Calle 48 - Pichincha,EW,2025,8,165.0,694
+Calle 46 - Bombona,WE,2025,8,432.0,347
+Avenida Ferrocarril Calzada oeste,NS,2025,8,166.0,347
+Avenida Ferrocarril Calzada este,SN,2025,8,148.0,347
+Calle 54,EW,2025,8,278.0,347
+Calle 52 Av La Playa Calzada norte,EW,2025,8,295.0,347
+Av Oriental Calzada este,SN,2025,8,332.0,347
+Av Oriental Calzada oeste,NS,2025,8,341.0,347
+Calle 58 Av Oriental Calzada norte,EW,2025,8,124.0,347
+Calle 58 Av Oriental Calzada sur,WE,2025,8,127.0,347
+Calle 52 Av La Playa Calzada sur,WE,2025,8,105.0,347
+Avenida Regional Paralela,NS,2025,8,468.0,347
+Av Primero de Mayo,EW,2025,8,71.0,347
+Avenida Regional Paralela,SN,2025,8,566.0,347
+Calle 53 Avenida de Greiff,EW,2025,8,181.0,347
+Avenida Regional,SN,2025,9,408.0,311
+Autopista Sur,NS,2025,9,522.0,311
+Carrera 64C,NS,2025,9,402.0,311
+Carrera 64C,SN,2025,9,433.0,311
+Avenida 80,NS,2025,9,784.0,311
+Avenida 80,SN,2025,9,779.0,311
+Avenida Las Palmas,NS,2025,9,576.0,311
+Avenida El Poblado,NS,2025,9,621.0,311
+Avenida Las Palmas,SN,2025,9,519.0,311
+Avenida El Poblado,SN,2025,9,611.0,311
+Avenida Guayabal,SN,2025,9,493.0,311
+Avenida 33,EW,2025,9,382.0,311
+Avenida Guayabal,NS,2025,9,481.0,311
+Calle 30,WE,2025,9,467.0,311
+Avenida 33,WE,2025,9,363.0,311
+Calle 30,EW,2025,9,477.0,311
+Avenida San Juan,WE,2025,9,466.0,311
+Avenida Ferrocarril,NS,2025,9,382.0,311
+Avenida San Juan,EW,2025,9,436.0,311
+Avenida Ferrocarril,SN,2025,9,369.0,311
+Avenida Oriental,NS,2025,9,355.0,311
+Avenida Colombia,WE,2025,9,399.0,311
+Avenida Oriental,SN,2025,9,396.0,311
+Avenida Las Vegas,NS,2025,9,203.0,622
+Avenida Colombia,EW,2025,9,408.0,311
+Avenida Las Vegas,SN,2025,9,208.5,622
+Carrera 65,SN,2025,9,341.0,311
+Avenida Nutibara,SN,2025,9,264.0,311
+Avenida Nutibara,NS,2025,9,256.0,311
+Carrera 43 - Girardot,NS,2025,9,331.0,311
+Girardot,NS,2025,9,109.0,311
+Carrera 45 - El Palo,SN,2025,9,390.0,311
+Calle 44 - San Juan Calzada Sur,WE,2025,9,140.0,311
+Carrera 51 - Bolivar,NS,2025,9,140.0,311
+Calle 44 - San Juan Calzada Norte,EW,2025,9,128.0,311
+Carrera 53 - Cundinamarca,SN,2025,9,125.0,311
+Carrera 54 - Cucuta,NS,2025,9,284.0,311
+Carrera 50 - Palace,SN,2025,9,255.0,311
+Carrera 47 - Sucre,NS,2025,9,298.0,311
+Calle 46 - Bombona,WE,2025,9,433.0,311
+Calle 54,EW,2025,9,276.0,311
+Calle 48 - Pichincha,EW,2025,9,164.5,622
+Avenida Ferrocarril Calzada oeste,NS,2025,9,167.0,311
+Av Oriental Calzada oeste,NS,2025,9,342.0,311
+Av Oriental Calzada este,SN,2025,9,335.0,311
+Avenida Ferrocarril Calzada este,SN,2025,9,149.0,311
+Calle 58 Av Oriental Calzada sur,WE,2025,9,127.0,311
+Calle 58 Av Oriental Calzada norte,EW,2025,9,124.0,311
+Calle 52 Av La Playa Calzada sur,WE,2025,9,105.0,311
+Calle 52 Av La Playa Calzada norte,EW,2025,9,295.0,311
+Av Primero de Mayo,EW,2025,9,69.0,311
+Calle 53 Avenida de Greiff,EW,2025,9,184.0,311
+Avenida Regional Paralela,NS,2025,9,471.0,311
+Avenida Regional Paralela,SN,2025,9,569.0,311
+Avenida Regional,SN,2025,10,410.0,491
+Carrera 64C,SN,2025,10,434.0,491
+Carrera 64C,NS,2025,10,401.0,491
+Autopista Sur,NS,2025,10,530.0,491
+Avenida 80,NS,2025,10,944.0,491
+Avenida 80,SN,2025,10,780.0,491
+Avenida El Poblado,NS,2025,10,623.0,491
+Avenida Las Palmas,SN,2025,10,519.0,491
+Avenida Las Palmas,NS,2025,10,573.0,491
+Avenida Guayabal,SN,2025,10,496.0,490
+Avenida Guayabal,NS,2025,10,480.0,490
+Avenida El Poblado,SN,2025,10,614.0,491
+Avenida San Juan,WE,2025,10,467.0,490
+Calle 30,EW,2025,10,478.0,490
+Calle 30,WE,2025,10,471.0,490
+Avenida 33,WE,2025,10,367.0,490
+Avenida 33,EW,2025,10,385.0,490
+Avenida San Juan,EW,2025,10,442.0,490
+Avenida Oriental,NS,2025,10,358.0,490
+Avenida Oriental,SN,2025,10,394.0,490
+Avenida Ferrocarril,SN,2025,10,371.0,490
+Avenida Ferrocarril,NS,2025,10,383.0,490
+Avenida Colombia,EW,2025,10,407.0,490
+Avenida Las Vegas,NS,2025,10,205.5,980
+Avenida Las Vegas,SN,2025,10,210.5,980
+Avenida Nutibara,SN,2025,10,275.0,490
+Avenida Nutibara,NS,2025,10,267.0,490
+Carrera 65,SN,2025,10,342.0,490
+Avenida Colombia,WE,2025,10,398.0,490
+Girardot,NS,2025,10,109.0,490
+Calle 44 - San Juan Calzada Norte,EW,2025,10,129.0,490
+Calle 44 - San Juan Calzada Sur,WE,2025,10,140.0,490
+Carrera 45 - El Palo,SN,2025,10,392.0,490
+Carrera 43 - Girardot,NS,2025,10,330.0,490
+Carrera 50 - Palace,SN,2025,10,254.0,490
+Carrera 51 - Bolivar,NS,2025,10,140.0,490
+Carrera 47 - Sucre,NS,2025,10,302.0,490
+Calle 48 - Pichincha,EW,2025,10,163.5,980
+Calle 46 - Bombona,WE,2025,10,434.0,490
+Carrera 53 - Cundinamarca,SN,2025,10,124.0,490
+Carrera 54 - Cucuta,NS,2025,10,285.0,490
+Av Oriental Calzada este,SN,2025,10,334.0,490
+Avenida Ferrocarril Calzada oeste,NS,2025,10,168.0,490
+Avenida Ferrocarril Calzada este,SN,2025,10,150.0,490
+Calle 54,EW,2025,10,276.0,490
+Calle 58 Av Oriental Calzada norte,EW,2025,10,123.0,490
+Av Oriental Calzada oeste,NS,2025,10,346.0,490
+Calle 52 Av La Playa Calzada sur,WE,2025,10,106.0,490
+Calle 58 Av Oriental Calzada sur,WE,2025,10,126.0,490
+Calle 52 Av La Playa Calzada norte,EW,2025,10,292.0,490
+Av Primero de Mayo,EW,2025,10,71.0,490
+Calle 53 Avenida de Greiff,EW,2025,10,185.0,490
+Avenida Regional Paralela,NS,2025,10,471.0,490
+Avenida Regional Paralela,SN,2025,10,570.0,490
+Avenida Regional,SN,2025,11,2.0,475
+Carrera 64C,NS,2025,11,5.0,475
+Autopista Sur,NS,2025,11,4.0,475
+Avenida 80,SN,2025,11,9.0,475
+Avenida 80,NS,2025,11,7.0,475
+Carrera 64C,SN,2025,11,6.0,475
+Avenida El Poblado,SN,2025,11,14.0,475
+Avenida Las Palmas,NS,2025,11,11.0,475
+Avenida Las Palmas,SN,2025,11,12.0,475
+Avenida El Poblado,NS,2025,11,13.0,475
+Avenida Guayabal,NS,2025,11,15.0,475
+Calle 30,WE,2025,11,19.0,475
+Avenida Guayabal,SN,2025,11,16.0,475
+Avenida 33,EW,2025,11,17.0,475
+Avenida 33,WE,2025,11,18.0,475
+Calle 30,EW,2025,11,20.0,475
+Avenida Ferrocarril,SN,2025,11,24.0,475
+Avenida San Juan,WE,2025,11,21.0,475
+Avenida San Juan,EW,2025,11,22.0,475
+Avenida Ferrocarril,NS,2025,11,23.0,475
+Avenida Oriental,SN,2025,11,25.0,475
+Avenida Las Vegas,SN,2025,11,78.5,950
+Avenida Oriental,NS,2025,11,26.0,475
+Avenida Colombia,WE,2025,11,31.0,475
+Avenida Colombia,EW,2025,11,32.0,475
+Avenida Las Vegas,NS,2025,11,77.0,950
+Avenida Nutibara,SN,2025,11,50.0,475
+Avenida Nutibara,NS,2025,11,51.0,475
+Carrera 65,SN,2025,11,52.0,475
+Carrera 45 - El Palo,SN,2025,11,122.0,475
+Girardot,NS,2025,11,115.0,475
+Carrera 50 - Palace,SN,2025,11,127.0,475
+Carrera 43 - Girardot,NS,2025,11,123.0,475
+Calle 44 - San Juan Calzada Sur,WE,2025,11,124.0,475
+Calle 44 - San Juan Calzada Norte,EW,2025,11,125.0,475
+Carrera 51 - Bolivar,NS,2025,11,126.0,475
+Carrera 53 - Cundinamarca,SN,2025,11,128.0,475
+Calle 46 - Bombona,WE,2025,11,133.0,475
+Carrera 54 - Cucuta,NS,2025,11,129.0,475
+Carrera 47 - Sucre,NS,2025,11,130.0,475
+Calle 48 - Pichincha,EW,2025,11,131.5,950
+Calle 54,EW,2025,11,134.0,475
+Calle 58 Av Oriental Calzada norte,EW,2025,11,139.0,475
+Avenida Ferrocarril Calzada este,SN,2025,11,135.0,475
+Avenida Ferrocarril Calzada oeste,NS,2025,11,136.0,475
+Av Oriental Calzada este,SN,2025,11,137.0,475
+Av Oriental Calzada oeste,NS,2025,11,138.0,475
+Calle 52 Av La Playa Calzada norte,EW,2025,11,141.0,475
+Calle 58 Av Oriental Calzada sur,WE,2025,11,140.0,475
+Calle 53 Avenida de Greiff,EW,2025,11,144.0,475
+Calle 52 Av La Playa Calzada sur,WE,2025,11,142.0,475
+Av Primero de Mayo,EW,2025,11,143.0,475
+Avenida Regional Paralela,NS,2025,11,146.0,475
+Avenida Regional Paralela,SN,2025,11,147.0,475
+Avenida Regional,SN,2025,12,413.0,495
+Autopista Sur,NS,2025,12,543.0,495
+Carrera 64C,SN,2025,12,432.0,495
+Carrera 64C,NS,2025,12,400.0,495
+Avenida 80,NS,2025,12,797.0,495
+Avenida 80,SN,2025,12,782.0,495
+Avenida El Poblado,NS,2025,12,626.0,495
+Avenida Las Palmas,NS,2025,12,569.0,495
+Avenida El Poblado,SN,2025,12,617.0,495
+Avenida Las Palmas,SN,2025,12,514.0,495
+Avenida Guayabal,SN,2025,12,505.0,495
+Avenida Guayabal,NS,2025,12,484.0,495
+Calle 30,EW,2025,12,481.0,495
+Calle 30,WE,2025,12,479.0,495
+Avenida 33,WE,2025,12,367.0,495
+Avenida 33,EW,2025,12,394.0,495
+Avenida San Juan,WE,2025,12,470.0,495
+Avenida Oriental,SN,2025,12,388.0,495
+Avenida Ferrocarril,SN,2025,12,370.0,495
+Avenida Ferrocarril,NS,2025,12,388.0,495
+Avenida San Juan,EW,2025,12,436.0,495
+Avenida Colombia,EW,2025,12,407.0,495
+Avenida Oriental,NS,2025,12,360.0,495
+Avenida Las Vegas,NS,2025,12,323.0,990
+Avenida Las Vegas,SN,2025,12,214.0,990
+Avenida Colombia,WE,2025,12,397.0,495
+Carrera 65,SN,2025,12,342.0,495
+Avenida Nutibara,NS,2025,12,280.0,495
+Avenida Nutibara,SN,2025,12,286.0,495
+Girardot,NS,2025,12,105.0,495
+Calle 44 - San Juan Calzada Norte,EW,2025,12,133.0,495
+Carrera 45 - El Palo,SN,2025,12,389.0,495
+Carrera 43 - Girardot,NS,2025,12,325.0,495
+Calle 44 - San Juan Calzada Sur,WE,2025,12,141.0,495
+Carrera 50 - Palace,SN,2025,12,254.0,495
+Carrera 51 - Bolivar,NS,2025,12,140.0,495
+Calle 48 - Pichincha,EW,2025,12,164.5,990
+Carrera 54 - Cucuta,NS,2025,12,287.0,495
+Carrera 53 - Cundinamarca,SN,2025,12,117.0,495
+Carrera 47 - Sucre,NS,2025,12,301.0,495
+Calle 46 - Bombona,WE,2025,12,434.0,495
+Avenida Ferrocarril Calzada oeste,NS,2025,12,169.0,495
+Av Oriental Calzada este,SN,2025,12,327.0,495
+Avenida Ferrocarril Calzada este,SN,2025,12,149.0,495
+Calle 54,EW,2025,12,273.0,495
+Av Oriental Calzada oeste,NS,2025,12,347.0,495
+Calle 58 Av Oriental Calzada norte,EW,2025,12,124.0,495
+Calle 58 Av Oriental Calzada sur,WE,2025,12,127.0,495
+Calle 52 Av La Playa Calzada norte,EW,2025,12,291.0,495
+Calle 52 Av La Playa Calzada sur,WE,2025,12,107.0,495
+Avenida Regional Paralela,NS,2025,12,475.0,495
+Calle 53 Avenida de Greiff,EW,2025,12,182.0,495
+Av Primero de Mayo,EW,2025,12,70.0,495
+Avenida Regional Paralela,SN,2025,12,563.0,495
+Avenida Regional,SN,2025,1,408.0,491
+Autopista Sur,NS,2025,1,538.0,491
+Carrera 64C,SN,2025,1,426.0,491
+Carrera 64C,NS,2025,1,403.0,491
+Avenida 80,NS,2025,1,787.0,491
+Avenida 80,SN,2025,1,772.0,490
+Avenida Las Palmas,NS,2025,1,572.0,489
+Avenida El Poblado,SN,2025,1,608.0,489
+Avenida El Poblado,NS,2025,1,621.0,489
+Avenida Las Palmas,SN,2025,1,511.0,489
+Avenida Guayabal,NS,2025,1,480.0,489
+Avenida Guayabal,SN,2025,1,495.0,489
+Avenida 33,WE,2025,1,366.0,489
+Avenida 33,EW,2025,1,374.0,489
+Calle 30,WE,2025,1,484.0,489
+Avenida San Juan,WE,2025,1,470.0,489
+Calle 30,EW,2025,1,504.0,489
+Avenida San Juan,EW,2025,1,425.0,489
+Avenida Ferrocarril,NS,2025,1,380.0,489
+Avenida Ferrocarril,SN,2025,1,374.0,489
+Avenida Oriental,SN,2025,1,398.0,489
+Avenida Colombia,WE,2025,1,402.0,489
+Avenida Las Vegas,NS,2025,1,204.0,978
+Avenida Colombia,EW,2025,1,384.0,489
+Avenida Oriental,NS,2025,1,372.0,489
+Carrera 65,SN,2025,1,349.0,489
+Avenida Nutibara,NS,2025,1,245.0,489
+Avenida Nutibara,SN,2025,1,249.0,489
+Avenida Las Vegas,SN,2025,1,210.5,978
+Girardot,NS,2025,1,113.0,489
+Carrera 45 - El Palo,SN,2025,1,396.0,489
+Carrera 43 - Girardot,NS,2025,1,363.0,489
+Calle 44 - San Juan Calzada Norte,EW,2025,1,127.0,489
+Carrera 51 - Bolivar,NS,2025,1,143.0,489
+Carrera 53 - Cundinamarca,SN,2025,1,125.0,489
+Carrera 50 - Palace,SN,2025,1,248.0,489
+Calle 44 - San Juan Calzada Sur,WE,2025,1,140.0,489
+Carrera 47 - Sucre,NS,2025,1,298.0,489
+Calle 48 - Pichincha,EW,2025,1,165.5,978
+Carrera 54 - Cucuta,NS,2025,1,277.0,489
+Calle 46 - Bombona,WE,2025,1,433.0,489
+Avenida Ferrocarril Calzada oeste,NS,2025,1,169.0,489
+Calle 54,EW,2025,1,277.0,489
+Avenida Ferrocarril Calzada este,SN,2025,1,151.0,489
+Av Oriental Calzada este,SN,2025,1,337.0,489
+Calle 58 Av Oriental Calzada norte,EW,2025,1,123.0,489
+Calle 58 Av Oriental Calzada sur,WE,2025,1,125.0,489
+Av Oriental Calzada oeste,NS,2025,1,362.0,489
+Av Primero de Mayo,EW,2025,1,69.0,489
+Calle 52 Av La Playa Calzada norte,EW,2025,1,295.0,489
+Calle 52 Av La Playa Calzada sur,WE,2025,1,100.0,489
+Avenida Regional Paralela,SN,2025,1,558.0,489
+Calle 53 Avenida de Greiff,EW,2025,1,177.0,489
+Avenida Regional Paralela,NS,2025,1,469.0,489
+Avenida Regional,SN,2025,2,413.0,443
+Autopista Sur,NS,2025,2,538.0,443
+Carrera 64C,NS,2025,2,406.0,443
+Carrera 64C,SN,2025,2,428.0,443
+Avenida 80,NS,2025,2,784.0,443
+Avenida Las Palmas,SN,2025,2,508.0,443
+Avenida El Poblado,NS,2025,2,617.0,443
+Avenida Las Palmas,NS,2025,2,568.0,443
+Avenida 80,SN,2025,2,772.0,443
+Avenida 33,EW,2025,2,367.0,443
+Avenida Guayabal,SN,2025,2,508.0,443
+Avenida Guayabal,NS,2025,2,483.0,443
+Avenida El Poblado,SN,2025,2,604.0,443
+Calle 30,WE,2025,2,489.0,443
+Avenida Ferrocarril,NS,2025,2,379.0,443
+Avenida 33,WE,2025,2,357.0,443
+Avenida San Juan,EW,2025,2,425.0,443
+Avenida San Juan,WE,2025,2,470.0,443
+Calle 30,EW,2025,2,479.0,443
+Avenida Ferrocarril,SN,2025,2,371.0,443
+Avenida Oriental,NS,2025,2,359.0,443
+Avenida Oriental,SN,2025,2,400.0,443
+Avenida Las Vegas,NS,2025,2,199.0,886
+Avenida Las Vegas,SN,2025,2,206.5,886
+Avenida Nutibara,SN,2025,2,248.0,443
+Avenida Nutibara,NS,2025,2,243.0,443
+Carrera 65,SN,2025,2,347.0,443
+Girardot,NS,2025,2,114.0,443
+Carrera 45 - El Palo,SN,2025,2,393.0,443
+Carrera 43 - Girardot,NS,2025,2,338.0,443
+Calle 44 - San Juan Calzada Sur,WE,2025,2,141.0,443
+Calle 44 - San Juan Calzada Norte,EW,2025,2,132.0,443
+Carrera 51 - Bolivar,NS,2025,2,142.0,443
+Carrera 50 - Palace,SN,2025,2,255.0,443
+Carrera 53 - Cundinamarca,SN,2025,2,125.0,443
+Carrera 54 - Cucuta,NS,2025,2,279.0,443
+Carrera 47 - Sucre,NS,2025,2,296.0,443
+Calle 48 - Pichincha,EW,2025,2,165.5,886
+Calle 46 - Bombona,WE,2025,2,441.0,443
+Calle 54,EW,2025,2,274.0,443
+Avenida Ferrocarril Calzada este,SN,2025,2,153.0,443
+Avenida Ferrocarril Calzada oeste,NS,2025,2,169.0,443
+Av Oriental Calzada este,SN,2025,2,339.0,443
+Av Oriental Calzada oeste,NS,2025,2,348.0,443
+Calle 58 Av Oriental Calzada norte,EW,2025,2,124.0,443
+Calle 58 Av Oriental Calzada sur,WE,2025,2,126.0,443
+Calle 52 Av La Playa Calzada norte,EW,2025,2,295.0,443
+Calle 52 Av La Playa Calzada sur,WE,2025,2,100.0,443
+Av Primero de Mayo,EW,2025,2,71.0,443
+Calle 53 Avenida de Greiff,EW,2025,2,179.0,443
+Avenida Regional Paralela,NS,2025,2,475.0,443
+Avenida Regional Paralela,SN,2025,2,565.0,443
+Avenida Regional,SN,2025,3,414.0,463
+Autopista Sur,NS,2025,3,537.0,463
+Avenida 80,NS,2025,3,780.0,463
+Carrera 64C,SN,2025,3,428.0,463
+Carrera 64C,NS,2025,3,405.0,463
+Avenida 80,SN,2025,3,770.0,463
+Avenida El Poblado,SN,2025,3,607.0,463
+Avenida Las Palmas,NS,2025,3,565.0,463
+Avenida Las Palmas,SN,2025,3,506.0,463
+Avenida El Poblado,NS,2025,3,621.0,463
+Calle 30,WE,2025,3,487.0,463
+Avenida 33,EW,2025,3,366.0,463
+Avenida Guayabal,SN,2025,3,510.0,463
+Avenida Guayabal,NS,2025,3,481.0,463
+Avenida 33,WE,2025,3,357.0,463
+Avenida San Juan,EW,2025,3,424.0,463
+Avenida Ferrocarril,SN,2025,3,368.0,463
+Avenida Ferrocarril,NS,2025,3,379.0,463
+Avenida San Juan,WE,2025,3,469.0,463
+Calle 30,EW,2025,3,475.0,463
+Avenida Oriental,SN,2025,3,400.0,463
+Avenida Oriental,NS,2025,3,356.0,463
+Avenida Las Vegas,SN,2025,3,203.0,926
+Avenida Colombia,WE,2025,3,401.0,463
+Avenida Colombia,EW,2025,3,379.0,463
+Avenida Las Vegas,NS,2025,3,195.0,926
+Carrera 65,SN,2025,3,347.0,463
+Avenida Nutibara,SN,2025,3,247.0,463
+Avenida Nutibara,NS,2025,3,242.0,463
+Girardot,NS,2025,3,113.0,463
+Calle 44 - San Juan Calzada Norte,EW,2025,3,133.0,463
+Carrera 51 - Bolivar,NS,2025,3,141.0,463
+Carrera 50 - Palace,SN,2025,3,256.0,463
+Carrera 45 - El Palo,SN,2025,3,393.0,463
+Carrera 43 - Girardot,NS,2025,3,337.0,463
+Calle 44 - San Juan Calzada Sur,WE,2025,3,140.0,463
+Calle 48 - Pichincha,EW,2025,3,168.0,926
+Carrera 54 - Cucuta,NS,2025,3,280.0,463
+Carrera 53 - Cundinamarca,SN,2025,3,125.0,463
+Carrera 47 - Sucre,NS,2025,3,296.0,463
+Avenida Ferrocarril Calzada oeste,NS,2025,3,168.0,463
+Av Oriental Calzada este,SN,2025,3,339.0,463
+Av Oriental Calzada oeste,NS,2025,3,347.0,463
+Calle 58 Av Oriental Calzada norte,EW,2025,3,124.0,463
+Calle 46 - Bombona,WE,2025,3,445.0,463
+Calle 54,EW,2025,3,274.0,463
+Avenida Ferrocarril Calzada este,SN,2025,3,153.0,463
+Calle 53 Avenida de Greiff,EW,2025,3,179.0,463
+Avenida Regional Paralela,NS,2025,3,471.0,463
+Av Primero de Mayo,EW,2025,3,71.0,463
+Calle 58 Av Oriental Calzada sur,WE,2025,3,126.0,463
+Calle 52 Av La Playa Calzada norte,EW,2025,3,296.0,463
+Calle 52 Av La Playa Calzada sur,WE,2025,3,100.0,463
+Avenida Regional Paralela,SN,2025,3,566.0,463

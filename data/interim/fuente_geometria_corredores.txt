@@ -1,0 +1,7 @@
+fuente=Geomedellin Segmento Vial - Flujo (VA_SIGMOV_Segmentovial/1)
+url=https://www.medellin.gov.co/servidormapas/rest/services/transporte/VA_SIGMOV_Segmentovial/MapServer/1
+alternativa_descartada=Eje de nomenclatura (VM_Transporte/0); OSM/osmnx no se uso
+crs_nativo=EPSG:9377
+umbral_fuzzy=85
+min_length_share=0.05
+nota=Segmento Vial - Flujo de Secretaria de Movilidad. Campo nombre.

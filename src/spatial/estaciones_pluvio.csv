@@ -1,0 +1,137 @@
+﻿codigo_estacion,nombre,lon,lat,ciudad,barrio
+2,Escuela Rural La Verde,-75.640688,6.186856,Medellin,La Verde
+3,Escuela Rural Yarumalito,-75.694264,6.233091,Medellin,Yarumalito
+4,I.E Hector Rogelio Montoya,-75.690804,6.343086,Medellin,Palmitas - Sector Central
+5,I.E Santa Elena,-75.492144,6.206213,Medellin,Santa Elena Sector Central
+7,Escuela Republica de Cuba,-75.577214,6.2939742,Medellin,La Esperanza
+8,Escuela CEDEPRO,-75.636239,6.2195903,Medellin,Buga - Patio Bonito
+9,Instituto Pedro Justo Berrio,-75.610934,6.237277,Medellin,Las Mercedes
+10,Escuela Rural El Boqueron,-75.657627,6.3153338,Medellin,Boqueron
+11,Escuela Rural Fabio Zuluaga,-75.651637,6.273131,Medellin,La Palma
+12,I.E Concejo de Medellin,-75.6005,6.258,Medellin,La Floresta
+14,Escuela El Triunfo,-75.584912,6.306341,Medellin,El Triunfo
+15,Colegio San Lucas,-75.566532,6.181003,Medellin,San Lucas
+16,I.E Ramon Munera Lopera,-75.543435,6.269766,Medellin,El Raizal
+17,Escuela El Corazon,-75.629765,6.247227,Medellin,El Corazon
+18,Escuela El Salado,-75.671025,6.211125,Medellin,El Salado
+19,Tecnologico Antioquia,-75.603738,6.1783204,Itagui,Las Americas-Zona Industrial No. 1
+20,Fundacion Hogares Claret,-75.611326,6.294109,Medellin,Pajarito
+21,Escuela Rural San Jose de la Montana,-75.639127,6.3040814,Medellin,San Jose de la Montana
+22,Escuela La Capilla del Rosario,-75.602037,6.205189,Medellin,Belen Rincon
+23,Instituto Jorge Robledo,-75.581609,6.2577236,Medellin,Carlos E. Restrepo
+24,I.E Republica de Uruguay,-75.576902,6.283694,Medellin,Alfonso Lopez
+25,Escuela Rural Astilleros,-75.666884,6.239765,Medellin,El Astillero
+26,Escuela Rural El Plan,-75.517291,6.2052556,Medellin,El Plan
+28,Liceo Salazar y Herrera,-75.605833,6.2486667,Medellin,La America
+29,Escuela Marina Orth,-75.643774,6.2323135,Medellin,Aguas Frias
+30,Salon Social Barbosa,-75.33045,6.4368667,Barbosa,Centro
+31,Colegio Jose Manuel Sierra,-75.445833,6.3758333,Girardota,Calle Bolivar
+32,Colegio Presbitero Bernardo Montoya,-75.498583,6.353983,Copacabana,Maria
+33,Santa Maria Goretti,-75.637469,6.094458,Caldas,La Docena
+34,I.E La Doctora,-75.61315,6.14144,Sabaneta,Vegas de la Doctora
+35,I.E Joaquin Vallejo Arbelaez,-75.54273,6.25513,Medellin,La Ladera
+36,Colegio Concejo de Itagui,-75.6438,6.16793,Itagui,Ditaires
+37,Liceo Fernando Velez,-75.5678,6.33755,Bello,El Carmelo
+39,I.E Pedro Octavio Amado,-75.61056,6.22179,Medellin,Altavista
+40,I.E Ciro Mendia,-75.55587,6.29009,Medellin,Moscu No1
+41,Comisaria El Poblado,-75.56616,6.20661,Medellin,La Florida
+43,Escuela Rural Quebrada Larga,-75.68567,6.20558,Medellin,Yarumalito
+44,I.E Villa Turbay,-75.53024,6.23563,Medellin,Villa Turbay
+45,AMVA,-75.574144,6.24215,Medellin,Calle Nueva
+46,I.E La Milagrosa,-75.55426,6.23506,Medellin,La Milagrosa
+47,Villa Nueva Sede La Luz,-75.49659,6.388517,Copacabana,Zarzal La Luz
+48,Escuela Rural Santa Angela,-75.59467,6.30446,Medellin,El Carmelo
+49,Colegio Latino (Av. Las Palmas),-75.5459,6.212167,Medellin,Las Palmas
+50,Universidad CES (Sabaneta),-75.604745,6.157871,Sabaneta,Virgen del Carmen
+51,Represa La Garcia,-75.6002,6.3619,Bello,La Primavera
+52,Centro Veterinario y de Zootecnia CES,-75.561747,6.144963,Envigado,Perico
+53,Colegio Eduardo Santos,-75.62938,6.25865,Medellin,Eduardo Santos
+54,I.E Juan Maria Cespedes,-75.597162,6.235286,Medellin,El Nogal - Los Almendros
+55,I.E Reino de Belgica,-75.54001,6.28466,Medellin,Maria Cano Carambolas
+56,I.E Inem Jose Felix de Restrepo Sede Santa Catalina,-75.560962,6.199783,Medellin,El Tesoro
+57,Escuela la Clara,-75.61859,6.042017,Caldas,La Clara
+58,Escuela Luis Javier Garcia Isaza,-75.6243,6.0477667,Caldas,La Salada Parte Baja
+60,Torre SIATA,-75.5889,6.2589,Medellin,Estadio
+62,Gimnasio Cantabria,-75.644131,6.137184,La Estrella,Pueblo Viejo
+63,Las Flores,-75.4503,6.248,Guarne,San Jose
+64,Ecoparque La Romera,-75.597556,6.1200278,Sabaneta,La Doctora
+65,I.E Las Lomitas,-75.601278,6.143111,Sabaneta,Las Lomitas
+66,I.E San Andres (Sede El Socorro),-75.452117,6.41035,Girardota,El Socorro
+70,Indural Km6 Medellin-Bogota,-75.522974,6.326448,Copacabana,Rodas
+71,CEFA,-75.56181,6.24641,Medellin,Boston
+74,Edificio Gaspar de Rodas - Bello,-75.558552,6.33546,Bello,Centro
+75,Institucion Educativa Rural El Tambo,-75.593111,6.4310278,San Pedro,El Tambo
+76,I.E. Fontidueno,-75.53774,6.33411,Bello,Fontidueno
+81,Bomberos Guayabal,-75.58697,6.21522,Medellin,Campo Amor
+88,CUIDA Juan Cojo,-75.450971,6.35678,Girardota,Juan Cojo
+89,I.E Pedro Nel,-75.567776,6.311368,Medellin,Florencia
+121,I.E Barrio Paris,-75.58156,6.31375,Bello,Paris
+127,I.E. Manuel Jose Sierra - Sede la Holanda,-75.48325,6.4193333,Girardota,La Holanda- parte alta
+129,Colegio Divino Salvador,-75.548388,6.237083,Medellin,Miraflores
+146,Club del adulto mayor - Sabaneta,-75.62225,6.1473056,Sabaneta,Prados de Sabaneta
+154,Centro de desarrollo infantil pequenos exploradores,-75.547917,6.309639,Bello,Santa Rita
+160,Samana - Pluviometro,-74.995111,5.4406389,Samana,La Palma
+165,Santa Rosa de Osos - Pluvio,-75.457861,6.6388889,Santa Rosa de Osos,Avenida crespo
+168,Santa Rita Guatape - Pluvio,-75.172694,6.3175556,Guatape,Santa Rita
+184,Miraflores,-75.549179,6.230016,Medellin,Cataluna
+189,Q. La Sanin - Pluviografica,-75.5461,6.203,Medellin,Las Palmas
+190,El Santuario - Pluvio,-75.274382,6.133837,El Santuario,El Saladito
+193,Fuente Clara - Pluviometro,-75.612835,6.132657,Sabaneta,La Doctora
+211,La Ladera,-75.554027,6.25119,Medellin,La Ladera
+227,Sonson - Pluvio,-75.309372,5.715972,Sonson,Centro
+230,Alcaldia La Estrella - Pluvio,-75.641617,6.1581428,La Estrella,El Dorado
+234,I.E Manuel Jose Caicedo - Pluviometro,-75.32722,6.43498,Barbosa,Aguas Calientes
+241,Sede Social Picacho Las Vegas,-75.583364,6.295145,Medellin,Picacho
+242,IE Jesus Maria Valle,-75.58216,6.30065,Medellin,Picacho
+244,Bomberos Envigado - Pluvio,-75.60088,6.16663,Envigado,Las Vegas
+248,Vivero EPM Piedras Blancas - Pluvio,-75.49397,6.28328,Guarne,Piedras Blancas
+253,Parque 3 Aguas - Pluvio,-75.63536,6.09628,Caldas,La Miel
+256,Puerto Triunfo - Pluviometro,-74.641494,5.868306,Puerto Triunfo,Sector Central
+261,Deslizamiento La raya - Pluviografica,-75.6481,6.1138,La Estrella,San Miguel
+266,Himalaya - Pluvio,-75.63962,6.14716,La Estrella,Pueblo Viejo
+267,Colegio Canadiense - Pluviografica,-75.63836,6.13166,La Estrella,Penas Blancas
+274,Carpinelo amapolita - Pluvio,-75.538194,6.287102,Medellin,Carpinelo
+275,Q. La loca El cafetal - Pluvio,-75.58002,6.31582,Bello,Paris
+278,Vereda Potrerito - Pluviografica,-75.321056,6.42525,Barbosa,Potrerito
+281,Megacolegio - Pluviografica,-75.585833,6.31043,Bello,Paris
+287,Represa piedras blancas - Pluvio,-75.50381,6.29692,Guarne,Penas Blancas
+288,Colegio Waldorf - Pluviografica,-75.647429,6.159259,La Estrella,Bellavista
+289,Seminario Redemptoris - Pluviografica,-75.537111,6.2241667,Medellin,Las Palmas
+295,Laguna Quitasol - Pluviografica,-75.555722,6.3578889,Bello,Tierradentro
+320,Palmitas potrera - Pluvio,-75.69977,6.356653,Medellin,Potrero - Miseranga
+323,Acueducto Hatillo - Pluviografica,-75.398234,6.415325,Barbosa,Hatillo
+324,E.R Jamundi - Pluviografica,-75.43623,6.36452,Girardota,Jamundi
+327,San Jose de las Vegas - Pluviografica,-75.538333,6.12,El Retiro,Carrizales
+328,Escuela Ingenieros Envigado - Pluviografica,-75.516944,6.156667,Envigado,Santa Catalina
+334,Manuel Mejia Vallejo - pluviografica,-75.565049,6.1673389,Envigado,Loma El Atravesado
+339,Ecoparque el Salado - Pluviografica,-75.56922,6.138681,Envigado,Pantanillo
+352,Institucion Educativa La Candelaria - Pluviografica,-75.542634,6.293682,Medellin,Santo Domingo Savio
+353,Villa del Socorro - Pluviografica,-75.553923,6.2955223,Medellin,Villa del Socorro
+356,Villa Niza - Pluviografica,-75.556784,6.295139,Medellin,Villa Niza
+373,Comfama Copacabana - Pluviografica,-75.48344,6.37659,Copacabana,Ancon Norte
+376,Feria de Ganado - Pluviografica,-75.561495,6.302319,Medellin,Belalcazar
+378,Edificio camacol - Pluviografica,-75.578594,6.253925,Medellin,Naranjal
+383,Salinas Caldas - Pluviografica,-75.66264,6.04833,Caldas,Salinas
+389,El Tesoro - Pluviografica,-75.458917,6.351694,Girardota,Manga Arriba
+392,Universidad San buenaventura - Pluviografica,-75.570111,6.330917,Bello,Salento
+394,Deprimido los musicos - Pluviografica,-75.58184,6.24745,Medellin,San Joaquin
+395,La harenala santa Maria- Pluviografica,-75.60391,6.18417,Itagui,Santa Maria No. 1
+418,Montanita San Antonio - Pluviografica,-75.666028,6.192194,Medellin,Montanita
+420,Pan de azucar - Pluviografica,-75.63792,6.140229,La Estrella,Pueblo Viejo
+421,CC Viva Envigado - Pluviografica,-75.59106,6.17685,Envigado,Las Vegas
+429,Perfilador de Viento - Pluviografica,-75.5899,6.2293,Medellin,Belen Las Playas
+432,Andalucia Caldas - Pluviografica,-75.62651,6.09259,Caldas,Andalucia
+434,Museo de Antioquia - Pluviografica,-75.568912,6.252415,Medellin,La Candelaria
+437,Paradero Jalisco San Felix - Pluviografica,-75.597,6.314333,Bello,El Carmelo
+445,Deprimido San Juan Con La 80 - Pluviografica,-75.602241,6.250381,Medellin,Lorena
+446,Deprimido Bulerias - Pluviografica,-75.589902,6.2395046,Medellin,Laureles
+447,Deprimido San Juan Con Av Ferrocarril - Pluviografica,-75.574976,6.245984,Medellin,Guayaquil
+451,Heliodora - Pluviografica,-75.587667,6.1608333,Envigado,El Dorado
+452,Puente Gabino - Pluviografica,-75.205885,6.559617,Yolombo,El Caney
+456,Pluviometro Arenys de mar,-75.606657,6.276306,Medellin,Blanquizal
+457,Ajizal,-75.6049,6.1936,Itagui,Ajizal
+475,Reserva El Centello - Pluviografica,-75.84983,5.50493,Jardin,Macanas
+481,Hospital La Estrella - Pluviografica,-75.643981,6.155455,La Estrella,La Chinca
+499,Ecoparque Pan de Azucar,-75.53578,6.24965,Medellin,Piedras Blancas – Matasano
+515,La Valeria - Caldas,-75.64334,6.09161,Caldas,La Valeria
+519,Deslizamiento Tierra Amarilla - Pluvio,-75.658492,6.153453,La Estrella,Tierra Amarilla

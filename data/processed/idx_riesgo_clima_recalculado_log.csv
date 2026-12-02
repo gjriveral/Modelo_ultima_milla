@@ -1,0 +1,11 @@
+﻿archivo,hoja,schema,filas_leidas,filas_validas,filas_descartadas,motivo,n
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,cobertura_minutos_insuficiente,373
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,comunas_con_variacion,20
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,estacion_asignada_haversine,136
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,estacion_catalogo,136
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,estacion_sin_asignar_tras_cruce,48
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,estacion_sin_coordenada,0
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,idx_anual_repetido_en_12_meses,3432
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,no_se_toco_placeholder_tesis_0_5,1
+pluviometria_clean.parquet,parquet,idx_riesgo_clima_recalculado,17678,15630,2048,supuesto_serie_mensual_como_diaria_semanal,1727
+_TOTAL,,,17678,15630,2048,todas,5873

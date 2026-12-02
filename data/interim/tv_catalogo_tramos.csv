@@ -1,0 +1,58 @@
+﻿corredor_raw,id_corredor,inicio,fin,longitud_km_declarada,n,archivo,hoja,columna_longitud,columna_inicio,columna_fin,corredor_canonico_raw,eje_fisico
+Avenida Regional,2,Tugo,San Juan,6.6,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Regional,Avenida Regional
+Carrera 64C,6,Punto Cero,Solla,5.3,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 64C,Carrera 64C
+Carrera 64C,5,Solla,Punto Cero,5.3,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 64C,Carrera 64C
+Autopista Sur,4,CTI,Calle 10,6.5,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Autopista Sur,Autopista Sur
+Avenida 80,7,Calle 65,Calle 30,5.1,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida 80,Avenida 80
+Avenida 80,9,Calle 30,Calle 65,5.1,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida 80,Avenida 80
+Avenida El Poblado,13,Calle 30,Calle 12Sur,3.8,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida El Poblado,Avenida El Poblado
+Avenida Las Palmas,12,Chuscalito,Sandiego,6.0,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Las Palmas,Avenida Las Palmas
+Avenida Las Palmas,11,Sandiego,Chuscalito,5.9,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Las Palmas,Avenida Las Palmas
+Avenida Guayabal,16,Calle 12Sur,Calle 30,4.1,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Guayabal,Avenida Guayabal
+Avenida Guayabal,15,Calle 30,Calle 12Sur,4.1,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Guayabal,Avenida Guayabal
+Avenida El Poblado,14,Calle 12Sur,Calle 30,3.8,491,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida El Poblado,Avenida El Poblado
+Avenida San Juan,21,Avenida 80,Avenida Regional,2.5,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida San Juan,Avenida San Juan / Calle 44
+Calle 30,20,Industriales,Avenida 80,2.9,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 30,Calle 30
+Calle 30,19,Avenida 80,Industriales,2.9,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 30,Calle 30
+Avenida 33,18,Avenida 80,Autopista Sur,2.6,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida 33,Avenida 33
+Avenida 33,17,Autopista Sur,Avenida 80,2.5,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida 33,Avenida 33
+Avenida San Juan,22,Avenida Regional,Avenida 80,2.5,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida San Juan,Avenida San Juan / Calle 44
+Avenida Oriental,26,Villanueva,San Juan,1.6,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Oriental,Avenida Oriental
+Avenida Oriental,25,San Juan,Villanueva,1.6,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Oriental,Avenida Oriental
+Avenida Ferrocarril,24,San Juan,Barranquilla,2.3,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Ferrocarril,Avenida Ferrocarril
+Avenida Ferrocarril,23,Barranquilla,San Juan,2.3,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Ferrocarril,Avenida Ferrocarril
+Avenida Colombia,32,Avenida Ferrocarril,Avenida 80,2.7,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Colombia,Avenida Colombia
+Avenida Las Vegas,38,Calle 4 Sur,Calle 12 Sur,1.0,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Las Vegas,Avenida Las Vegas
+Avenida Las Vegas,40,Calle 12 Sur,Calle 4 Sur,1.0,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Las Vegas,Avenida Las Vegas
+Avenida Nutibara,50,Avenida 33,Avenida San Juan,1.5,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Nutibara,Avenida Nutibara
+Avenida Nutibara,51,Avenida San Juan,Avenida 33,1.5,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Nutibara,Avenida Nutibara
+Carrera 65,52,Avenida San Juan,Barranquilla,2.2,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 65,Carrera 65
+Avenida Colombia,31,Avenida 80,Avenida Ferrocarril,2.7,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Colombia,Avenida Colombia
+Girardot,115,Av. La Playa,Calle 48,0.35,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Girardot,Girardot
+Avenida Las Vegas,116,Calle 10,Calle 18 Sur,2.9,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Las Vegas,Avenida Las Vegas
+Avenida Las Vegas,117,Calle 18 Sur,Calle 10,2.9,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Las Vegas,Avenida Las Vegas
+Calle 44 - San Juan Calzada Norte,125,Carrera 46 - Av Oriental,Avenida Ferrocarril,0.7,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 44 - San Juan Calzada Norte,Avenida San Juan / Calle 44
+Calle 44 - San Juan Calzada Sur,124,Avenida Ferrocarril,Carrera 45 -  El Palo,0.8,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 44 - San Juan Calzada Sur,Avenida San Juan / Calle 44
+Carrera 45 -  El Palo,122,Calle 44 - San Juan,Calle 58,1.3,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 45 - El Palo,Carrera 45 - El Palo
+Carrera 43 - Girardot,123,Calle 58,Calle 44 - San Juan,1.3,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 43 - Girardot,Carrera 43 - Girardot
+Carrera 50 - Palace,127,Calle 44 - San Juan,Calle 53 Avenida de Greiff,0.75,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 50 - Palace,Carrera 50 - Palace
+Carrera 51 - Bolivar,126,Calle 57 B,Calle 53 Avenida de Greiff,0.5,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 51 - Bolivar,Carrera 51 - Bolivar
+Carrera 47 - Sucre,130,Calle 57,Calle 48,0.85,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 47 - Sucre,Carrera 47 - Sucre
+Calle 48 - Pichincha,131,Carrera 53,Avenida Ferrocarril,0.4,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 48 - Pichincha,Calle 48 - Pichincha
+Calle 48 - Pichincha,132,Carrera 47,Carrera 51 - Bolivar,0.3,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 48 - Pichincha,Calle 48 - Pichincha
+Calle 46 - Bombona,133,Avenida Ferrocarril,Carrera 43,1.3,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 46 - Bombona,Calle 46 - Bombona
+Carrrera 53 - Cundinamarca,128,Calle 53 Avenida de Greiff,Calle 58 Av Oriental,0.45,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 53 - Cundinamarca,Carrera 53 - Cundinamarca
+Carrera 54 - Cucuta,129,Calle 58 Av Oriental,Calle 53 Avenida de Greiff,0.4,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Carrera 54 - Cucuta,Carrera 54 - Cucuta
+Av Oriental Calzada este,137,Calle 44 - San Juan,Calle 58,1.4,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Av Oriental Calzada este,Av Oriental
+Avenida Ferrocarril Calzada oeste,136,Calle 53 Avenida de Greiff,Calle 44 - San Juan,1.2,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Ferrocarril Calzada oeste,Avenida Ferrocarril
+Avenida Ferrocarril Calzada este,135,Calle 44 - San Juan,Calle 53 Avenida de Greiff,1.2,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Ferrocarril Calzada este,Avenida Ferrocarril
+Calle 54,134,Carrera 43,Carrera 51 - Bolivar,0.75,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 54,Calle 54
+Calle 58 Av Oriental Calzada norte,139,Carrera 47,Avenida Ferrocarril,1.0,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 58 Av Oriental Calzada norte,Calle 58 Av Oriental
+Av Oriental Calzada oeste,138,Calle 58,Calle 44 - San Juan,1.4,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Av Oriental Calzada oeste,Av Oriental
+Calle 52 Av La Playa Calzada sur,142,Carrera 46 - Av Oriental,Carrera 43,0.3,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 52 Av La Playa Calzada sur,Calle 52 Av La Playa
+Calle 58 Av Oriental Calzada sur,140,Avenida Ferrocarril,Carrera 47,1.0,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 58 Av Oriental Calzada sur,Calle 58 Av Oriental
+Calle 52 Av La Playa Calzada norte,141,Carrera 43,Carrera 50 - Palace,0.65,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 52 Av La Playa Calzada norte,Calle 52 Av La Playa
+Av Primero de Mayo,143,Carrera 50 - Palace,Carrera 51 - Bolivar,0.2,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Av Primero de Mayo,Av Primero de Mayo
+Calle 53 Avenida de Greiff,144,Carrera 51 - Bolivar,Avenida Ferrocarril,0.75,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Calle 53 Avenida de Greiff,Calle 53 Avenida de Greiff
+Avenida Regional Paralela,146,Solla,Punto Cero,5.6,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Regional Paralela,Avenida Regional Paralela
+Avenida Regional Paralela,147,Punto Cero,Solla,5.6,490,SIMM_PM_2.3.1_GRAL_INF10_Tiempos de viaje Entrega 10_04112025.xlsx,Octubre 2025,longitud km,Inicio,Fin,Avenida Regional Paralela,Avenida Regional Paralela

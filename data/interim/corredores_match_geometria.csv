@@ -1,0 +1,54 @@
+﻿corredor_canonico,miembros,sigmov_nombre,metodo,score
+Av Oriental,Av Oriental Calzada este; Av Oriental Calzada oeste,Av. Oriental >(N),exacto,100.0
+Av Oriental,Av Oriental Calzada este; Av Oriental Calzada oeste,Av. Oriental >(S),exacto,100.0
+Avenida 33,Avenida 33,Av. 33,exacto,100.0
+Avenida 33,Avenida 33,Av. 33 >Occidente,exacto,100.0
+Avenida 33,Avenida 33,Av. 33 >Oriente,exacto,100.0
+Avenida 33,Avenida 33,Avenida 33,exacto,100.0
+Avenida 80,Avenida 80,Av 80 (S),exacto,100.0
+Avenida 80,Avenida 80,Av 80 >(N),exacto,100.0
+Avenida 80,Avenida 80,Av 80 >(S),exacto,100.0
+Avenida 80,Avenida 80,Av. 80 (N),exacto,100.0
+Avenida 80,Avenida 80,Av. 80 >(N),exacto,100.0
+Avenida 80,Avenida 80,Av. 80 >(S),exacto,100.0
+Avenida 80,Avenida 80,Avenida 80 (S),exacto,100.0
+Avenida Colombia,Avenida Colombia,Calle 50 / Colombia,alias_oficial,100.0
+Avenida Colombia,Avenida Colombia,Calle 50 /Colombia,alias_oficial,100.0
+Avenida El Poblado,Avenida El Poblado,Av. El Poblado >(N),exacto,100.0
+Avenida El Poblado,Avenida El Poblado,Av. El Poblado >(S),exacto,100.0
+Avenida Ferrocarril,Avenida Ferrocarril; Avenida Ferrocarril Calzada este; Avenida Ferrocarril Calzada oeste,Av. del Ferrocarril >(N),alias_oficial,100.0
+Avenida Ferrocarril,Avenida Ferrocarril; Avenida Ferrocarril Calzada este; Avenida Ferrocarril Calzada oeste,Av. del Ferrocarril >(S),alias_oficial,100.0
+Avenida Ferrocarril,Avenida Ferrocarril; Avenida Ferrocarril Calzada este; Avenida Ferrocarril Calzada oeste,Avenida Ferrocarril,exacto,100.0
+Avenida Guayabal,Avenida Guayabal,Av. Guayabal >(N),exacto,100.0
+Avenida Guayabal,Avenida Guayabal,Av. Guayabal >(S),exacto,100.0
+Avenida Las Palmas,Avenida Las Palmas,Av. Las Palmas >Occidente,exacto,100.0
+Avenida Las Palmas,Avenida Las Palmas,Av. Las Palmas >Oriente,exacto,100.0
+Avenida Las Palmas,Avenida Las Palmas,Avenida Palmas,fuzzy,87.5
+Avenida Las Palmas,Avenida Las Palmas,Vía Las Palmas,fuzzy,87.5
+Avenida Las Vegas,Avenida Las Vegas,Av. Las Vegas,exacto,100.0
+Avenida Las Vegas,Avenida Las Vegas,Av. Las Vegas >(N),exacto,100.0
+Avenida Las Vegas,Avenida Las Vegas,Av. Las Vegas >(S),exacto,100.0
+Avenida Nutibara,Avenida Nutibara,Av. Nutibara >NorOccidente,exacto,100.0
+Avenida Nutibara,Avenida Nutibara,Av. Nutibara >SurOriente,exacto,100.0
+Avenida Oriental,Avenida Oriental,Av. Oriental >(N),exacto,100.0
+Avenida Oriental,Avenida Oriental,Av. Oriental >(S),exacto,100.0
+Avenida Regional,Avenida Regional,Regional Oriental,alias_oficial,100.0
+Avenida San Juan / Calle 44,Avenida San Juan; Calle 44 - San Juan Calzada Norte; Calle 44 - San Juan Calzada Sur,Av. San Juan ,exacto,100.0
+Avenida San Juan / Calle 44,Avenida San Juan; Calle 44 - San Juan Calzada Norte; Calle 44 - San Juan Calzada Sur,Av. San Juan >Occidente,exacto,100.0
+Avenida San Juan / Calle 44,Avenida San Juan; Calle 44 - San Juan Calzada Norte; Calle 44 - San Juan Calzada Sur,Av. San Juan >Oriente,exacto,100.0
+Avenida San Juan / Calle 44,Avenida San Juan; Calle 44 - San Juan Calzada Norte; Calle 44 - San Juan Calzada Sur,Calle 44 / San Juan,exacto,100.0
+Calle 30,Calle 30,Calle 30,exacto,100.0
+Calle 48 - Pichincha,Calle 48 - Pichincha,Calle 48 / Pichincha,exacto,100.0
+Calle 54,Calle 54,Calle 54,exacto,100.0
+Carrera 43 - Girardot,Carrera 43 - Girardot,Carrera 43 / Girardot,exacto,100.0
+Carrera 43 - Girardot,Carrera 43 - Girardot,Girardot,exacto,100.0
+Carrera 45 - El Palo,Carrera 45 - El Palo,Carrera 45 / El Palo,exacto,100.0
+Carrera 47 - Sucre,Carrera 47 - Sucre,Carrera 47 / Sucre,exacto,100.0
+Carrera 50 - Palace,Carrera 50 - Palace,Carrera 50 / Palacé,exacto,100.0
+Carrera 51 - Bolivar,Carrera 51 - Bolivar,Carrera 51 / Bolivar,exacto,100.0
+Carrera 51 - Bolivar,Carrera 51 - Bolivar,Carrera 51 / Bolívar,exacto,100.0
+Carrera 54 - Cucuta,Carrera 54 - Cucuta,Carrera 54 / Cúcuta,exacto,100.0
+Carrera 64C,Carrera 64C,Carrera 64C,exacto,100.0
+Carrera 65,Carrera 65,Carrera 65,exacto,100.0
+Carrera 53 - Cundinamarca,Carrera 53 - Cundinamarca,Carrera 53 / Cundinamarca,exacto,100.0
+Girardot,Girardot,Girardot,exacto,100.0

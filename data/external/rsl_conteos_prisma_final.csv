@@ -1,0 +1,27 @@
+﻿etapa,descripcion,registros_brutos,duplicados_eliminados,total_tras_etapa,n
+identificacion,Scopus,27950,,,
+identificacion,Web of Science,528,,,
+identificacion,IEEE Xplore,855,,,
+identificacion,ScienceDirect,152,,,
+identificacion,TOTAL,29485,,,
+deduplicacion,TOTAL,,920,28565,
+cribado_titulo_resumen,TOTAL,,,28565,
+cribado_titulo_resumen_excluidos,no coincide con ninguna cadena de busqueda (6 ejes),,,,26003
+cribado_titulo_resumen_excluidos,no cumple rubrica del eje asignado (ver rsl_cribado_resumen.csv),,,,745
+sought_retrieval,"informes buscados para recuperacion (incluir+dudoso, doble cribado)",,,,1822
+eligibility,informes evaluados para elegibilidad,,,,1822
+eligibility,"  de estos, con texto completo efectivamente consultado (OA automatizado 707 + manual 151)",,,,858
+eligibility_excluidos,no cumple criterio central de E5 (XGBoost+SHAP + anclaje urbano),,,,242
+eligibility_excluidos,fuera de la ventana temporal 2020-2026,,,,186
+eligibility_excluidos,map matching solo como preprocesamiento (E3),,,,79
+eligibility_excluidos,texto completo no disponible (reporte no recuperado),,,,76
+eligibility_excluidos,no cumple criterio central de E3 (conflacion geometrica),,,,42
+eligibility_excluidos,no cumple criterio central de E1 (ABM+ML),,,,10
+eligibility_excluidos,no cumple criterio central de E2 (validacion espacial),,,,7
+eligibility_excluidos,no es un estudio individual (volumen de actas/editorial),,,,2
+eligibility_excluidos,no cumple criterio central de E4 (vulnerabilidad x siniestralidad),,,,1
+eligibility_excluidos,no cumple criterio central de E6 (ultima milla x vulnerabilidad),,,,1
+eligibility_excluidos,TOTAL EXCLUIDOS,,,,646
+incluidos,informes incluidos (registros con decision_final_gabriel=incluir),,,,1176
+incluidos,"  de estos, reportes duplicados del mismo estudio (preprint/congreso/reimpresion)",,,,11
+incluidos,ESTUDIOS UNICOS INCLUIDOS EN LA SINTESIS,,,,1165

@@ -1,0 +1,9 @@
+﻿archivo,hoja,schema,filas_leidas,filas_validas,filas_descartadas,motivo,n
+aforo_clean.parquet,sjoin,punto_comuna,16772,15345,1427,fuera_de_poligono,314
+aforo_clean.parquet,sjoin,punto_comuna,16772,15345,1427,location_invalida,1113
+pluviometria_clean.parquet,sjoin,punto_comuna,17678,8093,9585,fuera_de_poligono,7869
+pluviometria_clean.parquet,sjoin,punto_comuna,17678,8093,9585,sin_coordenada,1716
+tiempos_viaje_clean.parquet,corredores_comuna_pesos.csv,corredor_comuna_ponderado,1510,275,1370,eje_sin_length_share,1258
+tiempos_viaje_clean.parquet,corredores_comuna_pesos.csv,corredor_comuna_ponderado,1510,275,1370,ejes_tv,33
+siniestralidad_clean.parquet,ya_agregado,comuna_mes,2989,2989,0,sin_descartes,0
+_TOTAL,,,38949,26702,12382,todas,12303
